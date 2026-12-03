@@ -1,0 +1,3 @@
+# VR Wellbeing Challenge — draft protocol
+
+Educational demonstration, not evidence of clinical efficacy. Use voluntary participation, a standardized seated baseline and approximately five minutes of VR. Record EDA (SCL), ECG-derived RMSSD and respiration where available. Synchronize event markers, check signal quality and artifacts, counterbalance order where feasible. Agree on baseline duration, scoring and exclusions before testing; compare changes within participants and avoid treating breathing-induced HRV changes as proof of well-being. No identifiable recordings in GitHub. Final protocol and scoring require instructor approval.
