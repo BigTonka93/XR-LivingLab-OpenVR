@@ -1,0 +1,3 @@
+# Art Portal 0.9
+
+Original September 2026 prototype, WorldViz Vizard 8.3.1, Quest 3 via Link/Air Link and OpenXR. Run the Python file in Vizard (F5). OpenXR is attempted automatically; failure falls back to desktop. Set USE_QUEST3_OPENXR=False to force desktop. F/G change effects, V toggles portal, B boosts, 0 selects clear stereo test. The environment root is configurable via VIZARD_ENV_ROOT or a local VizardEnvironments directory. Obtain the referenced WorldViz models lawfully; they are not included. Demonstration of perception and interaction, not a therapeutic intervention. Stop if uncomfortable. Runtime tests pending after import.
