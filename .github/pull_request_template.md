@@ -15,7 +15,8 @@ Report PASS, FAIL or NOT TESTED for each.
 - Stop, restart and relative paths:
 - BIOPAC (optional):
 ## Rights and documentation
-- [ ] All authors agree to GPL-3.0 publication
+- [ ] All authors consented to GPL-3.0 code publication before the first public push
 - [ ] Asset rights documented
 - [ ] No participant data, secrets or proprietary SDK files
 - [ ] Separate English and Polish documentation and disclosed limitations
+- [ ] Authorship, year, license, original URL and citation are provided; existing copyright notices are preserved

@@ -2,7 +2,7 @@
 
 # Konfiguracja i testowanie Vizarda
 
-Zainstaluj [Vizard 8](https://www.worldviz.com/vizard) na Windows; wersja docelowa to 8.3.1. Zastrzeżone środowisko wykonawcze instalujesz osobno. Tryb demonstracyjny podlega ograniczeniom producenta.
+Zainstaluj [Vizard 8](https://www.worldviz.com/vizard) na Windows; wersja docelowa to 8.3.1. Zastrzeżone środowisko wykonawcze instalujesz osobno. Licencja Free służy wyłącznie do ewaluacji i użytku osobistego, nie do zajęć akademickich; skrypt kończy się po pięciu minutach działania. Na uprawnionym stanowisku testowym można tymczasowo skrócić `SESSION_SECONDS` do 60–120 s, a przed oddaniem przywrócić 300 s. Pełne testy wykonaj z licencją odpowiednią do zastosowania i czasu pracy. Licencja Lite pozwala na pracę ze skryptami w ramach zajęć bez tego limitu; publikowane pliki EXE w edycjach Free/Lite nadal mają limit pięciu minut. [Edycje](https://docs.worldviz.com/vizard/latest/Installation.htm) · [Warunki licencji](https://docs.worldviz.com/vizard/latest/Legal_stuff.htm) · [Publikowanie EXE](https://docs.worldviz.com/vizard/latest/Publishing_as_an_EXE.htm).
 
 **Desktop:** otwórz skrypt w edytorze, naciśnij F5 i wybierz Desktop. Gogle i środowisko OpenXR nie są potrzebne.
 

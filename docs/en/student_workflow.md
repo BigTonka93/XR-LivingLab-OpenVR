@@ -15,6 +15,8 @@ Every week: commit and push to the same project branch; comment in the same PR w
 
 ## Detailed requirements
 
+- [Session 1 – setup and concept](session_01_requirements.md)
+- [Session 2 – artistic environment](session_02_requirements.md)
 - [Session 3 – complete experience beta](session_03_requirements.md)
 - [Session 4 – final application and evaluation](session_04_requirements.md)
 
@@ -24,8 +26,8 @@ See the [24 environment ideas](environment_ideas.md).
 
 ## Technical review
 
-Only paths under `experiences/students/<lowercase-github-login>/` may change. In Files changed, review all changes and both paths of renames. No student code is executed as part of the scope check. Do not merge if the scope check fails or is missing; a human must still review changed paths and code. Check the latest head commit before merging. Test untrusted student code only on an appropriate isolated station without secrets or participant data.
+Only paths under `experiences/students/<lowercase-github-login>/` may change. In Files changed, review all changes and both paths of renames. No student code is executed as part of the scope check. [Instructor PR review guide](pr_review.md). Do not merge if the scope check fails or is missing; a human must still review changed paths and code. Check the latest head commit before merging. Test untrusted student code only on an appropriate isolated station without secrets or participant data.
 
 ## Final acceptance
 
-A reproducible entry script main.py, local legal assets and relative paths, independent desktop launch, headset operation where equipment is available, a clear psychological objective, art as part of the experience, safe interruption and restart, optional BIOPAC, and separate English/Polish documentation. Report untested hardware honestly.
+A reproducible entry script main.py, local legal assets and relative paths, independent desktop launch, headset operation where equipment is available, a clear psychological objective, art as part of the experience, safe interruption and restart, software event markers (BIOPAC hardware optional), and separate English/Polish documentation. Report untested hardware honestly.

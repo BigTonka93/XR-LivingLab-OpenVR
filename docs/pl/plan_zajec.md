@@ -15,6 +15,8 @@ Co tydzień wykonaj commit i push do tej samej gałęzi projektu. W tym samym Pu
 
 ## Szczegółowe wymagania
 
+- [Zajęcia 1 – uruchomienie i koncepcja](wymagania_zajecia_01.md)
+- [Zajęcia 2 – środowisko artystyczne](wymagania_zajecia_02.md)
 - [Zajęcia 3 – wersja beta doświadczenia](wymagania_zajecia_03.md)
 - [Zajęcia 4 – gotowa aplikacja i ewaluacja](wymagania_zajecia_04.md)
 
@@ -24,8 +26,8 @@ Zobacz [24 propozycje środowisk](pomysly_na_srodowiska.md): realistyczne i wykr
 
 ## Kontrola techniczna
 
-Zmieniać wolno wyłącznie ścieżki w `experiences/students/<login-github-małymi-literami>/`. W Files changed sprawdzamy wszystkie zmiany i obie ścieżki przenoszonych plików. Kontrola zakresu nie uruchamia kodu studenta. Nie scalaj zgłoszenia, jeśli kontrola nie przeszła lub nie została wykonana; człowiek nadal musi sprawdzić ścieżki i kod. Przed scaleniem sprawdź najnowszy commit. Nieznany kod testuj na odpowiednio odizolowanym stanowisku bez sekretów ani danych uczestników.
+Zmieniać wolno wyłącznie ścieżki w `experiences/students/<login-github-małymi-literami>/`. W Files changed sprawdzamy wszystkie zmiany i obie ścieżki przenoszonych plików. Kontrola zakresu nie uruchamia kodu studenta. [Instrukcja kontroli PR dla prowadzącego](kontrola_pr.md). Nie scalaj zgłoszenia, jeśli kontrola nie przeszła lub nie została wykonana; człowiek nadal musi sprawdzić ścieżki i kod. Przed scaleniem sprawdź najnowszy commit. Nieznany kod testuj na odpowiednio odizolowanym stanowisku bez sekretów ani danych uczestników.
 
 ## Kryteria końcowe
 
-Powtarzalne uruchomienie przez main.py, legalne lokalne zasoby i ścieżki względne, samodzielny tryb desktop, działanie w goglach tam, gdzie sprzęt jest dostępny, określony cel psychologiczny, sztuka jako element doświadczenia, bezpieczne przerwanie i restart, opcjonalny BIOPAC oraz osobna dokumentacja polska i angielska. Uczciwie oznacz sprzęt, którego nie testowano.
+Powtarzalne uruchomienie przez main.py, legalne lokalne zasoby i ścieżki względne, samodzielny tryb desktop, działanie w goglach tam, gdzie sprzęt jest dostępny, określony cel psychologiczny, sztuka jako element doświadczenia, bezpieczne przerwanie i restart, programowe markery (sprzęt BIOPAC opcjonalny) oraz osobna dokumentacja polska i angielska. Uczciwie oznacz sprzęt, którego nie testowano.

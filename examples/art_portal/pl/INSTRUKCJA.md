@@ -22,6 +22,6 @@ Umieść legalnie pozyskany gallery.osgb i zależności w `VizardEnvironments/wo
 
 VR: śledzenie optyczne dłoni, jeśli jest dostępne, w przeciwnym razie kontrolery w trybie AUTO. Spusty zmieniają efekt, A przełącza portal, B wzmacnia efekt, X resetuje rozmiar. Operator może korzystać z klawiatury.
 
-Przerwij w razie dyskomfortu. To nie jest zwalidowana interwencja kliniczna. BIOPAC nie został zintegrowany; zobacz [szablon](../../../template/pl/INSTRUKCJA.md).
+To demonstracja techniczna, nie kompletne pięciominutowe doświadczenie. Efekty obejmują migotanie, deformacje obrazu i intensywne zmiany percepcyjne. Nie stosuj ich u osób z nadwrażliwością na takie bodźce; uczestnik może natychmiast przerwać w razie dyskomfortu. To nie jest zwalidowana interwencja kliniczna. BIOPAC nie został zintegrowany; zobacz [szablon](../../../template/pl/INSTRUKCJA.md).
 
 Działanie tej demonstracji w trybie desktop i VR nie zostało przetestowane. Efekty stereoskopowe wymagają testów GPU.

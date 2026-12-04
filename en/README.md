@@ -7,7 +7,7 @@ Open-source research and teaching prototypes using art and virtual reality to su
 ## Getting started
 
 1. Install [WorldViz Vizard 8.3.1](https://www.worldviz.com/vizard) on Windows. Run scripts in Vizard, not ordinary Python.
-2. Fork the repository to your GitHub account and clone your fork (e.g. using GitHub Desktop). For testing only, you can download a ZIP.
+2. Read the [publication rules](CONTRIBUTING.md#authors-and-rights) before creating a public fork. Fork the repository to your GitHub account and clone your fork (e.g. using GitHub Desktop). For testing only, you can download a ZIP.
 3. Open an example script in the Vizard IDE, press F5 and choose Desktop or VR.
 4. Choose a starting point:
 
@@ -17,7 +17,7 @@ Open-source research and teaching prototypes using art and virtual reality to su
 | [Art Portal](../examples/art_portal/en/README.md) | Gallery and perceptual effects |
 | [Leaves on a Stream](../examples/leaves_on_stream/en/README.md) | Five-minute mindfulness and cognitive defusion exercise |
 
-5. Copy the chosen example or starter into your individual directory under [experiences/students/](../experiences/students/en/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
+5. Copy the chosen example or starter into your individual directory under [experiences/students/](../experiences/students/en/README.md). Copy the folder contents without an extra enclosing directory; rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
 
 Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](../docs/en/student_workflow.md).
 
@@ -25,6 +25,8 @@ Submit progress every week by pushing to your project branch and updating one dr
 
 ## Detailed requirements
 
+- [Session 1 – setup and concept](../docs/en/session_01_requirements.md)
+- [Session 2 – artistic environment](../docs/en/session_02_requirements.md)
 - [Session 3 – complete experience beta](../docs/en/session_03_requirements.md)
 - [Session 4 – final application and evaluation](../docs/en/session_04_requirements.md)
 

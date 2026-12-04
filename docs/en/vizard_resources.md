@@ -2,7 +2,7 @@
 
 # Vizard setup and testing
 
-Install [Vizard 8](https://www.worldviz.com/vizard) on Windows; target version 8.3.1. Install the proprietary runtime separately. Demo mode is subject to vendor limitations.
+Install [Vizard 8](https://www.worldviz.com/vizard) on Windows; target version 8.3.1. Install the proprietary runtime separately. The Free license is limited to personal and evaluation use, not academic use; scripts exit after five minutes. On an appropriately licensed test workstation, temporarily shorten `SESSION_SECONDS` to 60–120 s for quick tests and restore 300 s before submission. Run full tests using a license appropriate for the use and runtime. Lite permits classroom script execution without this time limit; published EXEs in Free/Lite still have a five-minute limit. [Editions](https://docs.worldviz.com/vizard/latest/Installation.htm) · [License terms](https://docs.worldviz.com/vizard/latest/Legal_stuff.htm) · [Publishing EXEs](https://docs.worldviz.com/vizard/latest/Publishing_as_an_EXE.htm).
 
 **Desktop:** open the script in the IDE, press F5 and select Desktop. No headset or OpenXR runtime is needed.
 

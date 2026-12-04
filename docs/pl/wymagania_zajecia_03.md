@@ -16,6 +16,6 @@ Przekształcenie środowiska artystycznego z zajęć 2 w spójne, około pięcio
 - [ ] Aktualizacja dokumentacji koncepcji, sterowania, zasobów i ograniczeń.
 
 ## Oddanie
-Commit i push do tej samej gałęzi we własnym forku; aktualizacja tego samego roboczego Pull Requesta (Draft). Wszystkie zmiany tylko w `experiences/students/<login-github>`. Opisz, co działa, wyniki testów, błędy i plan poprawek przed zajęciami 4.
+Commit i push do tej samej gałęzi we własnym forku (lub uzgodniona wcześniej niepubliczna ścieżka zaliczenia); aktualizacja tego samego roboczego Pull Requesta (Draft). Wszystkie zmiany tylko w `experiences/students/<login-github>`. Opisz, co działa, wyniki testów, błędy i plan poprawek przed zajęciami 4.
 
 Kryterium odbioru: prowadzący może przejść całą sekwencję beta od uruchomienia do zakończenia i bezpiecznie ją przerwać. Prototyp nie jest zwalidowaną interwencją kliniczną.

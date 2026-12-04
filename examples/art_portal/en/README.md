@@ -22,6 +22,6 @@ Place legally obtained gallery.osgb and its dependencies in `VizardEnvironments/
 
 VR: optical hand tracking if supported, otherwise controllers in AUTO mode. Triggers change effect, A toggles portal, B boosts, X resets size. The operator can use the keyboard.
 
-Stop if uncomfortable. This is not a clinically validated intervention. BIOPAC is not integrated; see the [starter](../../../template/en/README.md).
+This is a technical demonstration, not a complete five-minute experience. Effects include flicker, image distortion and intense perceptual changes. Avoid these effects for people sensitive to such stimuli; participants must be able to stop immediately if uncomfortable. This is not a clinically validated intervention. BIOPAC is not integrated; see the [starter](../../../template/en/README.md).
 
 Desktop and VR execution are not yet tested for this demo. GPU-intensive stereo shaders require testing.

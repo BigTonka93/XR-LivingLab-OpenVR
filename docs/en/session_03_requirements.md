@@ -16,6 +16,6 @@ Turn the artistic environment from session 2 into a coherent, approximately five
 - [ ] Updated concept, controls, assets and limitations documentation.
 
 ## Submission
-Commit and push to the same project branch in your fork; update the same draft PR. Change only your `experiences/students/<github-login>` folder. Describe working features, test results, problems and planned fixes.
+Commit and push to the same project branch in your fork (or the previously agreed non-public assessment route); update the same draft PR. Change only your `experiences/students/<github-login>` folder. Describe working features, test results, problems and planned fixes.
 
 Acceptance: the instructor can run the complete beta and safely interrupt it. This is not a validated clinical intervention.

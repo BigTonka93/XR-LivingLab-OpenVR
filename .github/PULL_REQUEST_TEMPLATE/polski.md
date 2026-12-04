@@ -15,7 +15,8 @@ Podaj dla każdego testu: zaliczono, nie zaliczono lub nie testowano.
 - Przerwanie, restart i ścieżki względne:
 - BIOPAC (opcjonalny):
 ## Prawa i dokumentacja
-- [ ] Wszyscy autorzy wyrażają zgodę na publikację na GPL-3.0
+- [ ] Zgoda wszystkich autorów na publikację kodu na GPL-3.0 została uzyskana przed pierwszym publicznym pushem
 - [ ] Udokumentowano prawa do zasobów
 - [ ] Nie zamieszczono danych uczestników, sekretów ani zastrzeżonych plików SDK
 - [ ] Osobna dokumentacja polska i angielska oraz opis ograniczeń
+- [ ] Podano autorstwo, rok, licencję, adres oryginału i sposób cytowania; zachowano wcześniejsze oznaczenia praw autorskich

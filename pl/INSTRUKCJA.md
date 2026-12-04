@@ -7,7 +7,7 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 ## Jak zacząć
 
 1. Zainstaluj [WorldViz Vizard 8.3.1](https://www.worldviz.com/vizard) na Windows. Uruchamiaj skrypty w Vizardzie, nie w zwykłym Pythonie.
-2. Utwórz fork na swoim koncie GitHub i sklonuj go (np. przez GitHub Desktop). Do samego testowania możesz pobrać ZIP.
+2. Przed utworzeniem publicznego forka przeczytaj [zasady publikacji](ZASADY_WSPOLPRACY.md#autorzy-i-prawa). Utwórz fork na swoim koncie GitHub i sklonuj go (np. przez GitHub Desktop). Do samego testowania możesz pobrać ZIP.
 3. Otwórz skrypt przykładu w edytorze Vizarda, naciśnij F5 i wybierz tryb Desktop lub VR.
 4. Wybierz punkt wyjścia:
 
@@ -17,7 +17,7 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 | [Portal sztuki](../examples/art_portal/pl/INSTRUKCJA.md) | Galeria i efekty percepcyjne |
 | [Liście na strumieniu](../examples/leaves_on_stream/pl/INSTRUKCJA.md) | Pięciominutowe ćwiczenie uważności i defuzji poznawczej |
 
-5. Skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/INSTRUKCJA.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](ZASADY_WSPOLPRACY.md).
+5. Skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/INSTRUKCJA.md). Skopiuj zawartość katalogu (nie dodatkowy katalog nadrzędny), zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](ZASADY_WSPOLPRACY.md).
 
 Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](../docs/pl/plan_zajec.md).
 
@@ -25,6 +25,8 @@ Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pul
 
 ## Wymagania na kolejne etapy
 
+- [Zajęcia 1 – uruchomienie i koncepcja](../docs/pl/wymagania_zajecia_01.md)
+- [Zajęcia 2 – środowisko artystyczne](../docs/pl/wymagania_zajecia_02.md)
 - [Zajęcia 3 – wersja beta doświadczenia](../docs/pl/wymagania_zajecia_03.md)
 - [Zajęcia 4 – gotowa aplikacja i ewaluacja](../docs/pl/wymagania_zajecia_04.md)
 
