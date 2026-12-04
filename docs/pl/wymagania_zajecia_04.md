@@ -14,6 +14,8 @@ Przedstawić działające, ukończone doświadczenie VR i poddać je testom na w
 - [ ] Jeśli sprzęt jest dostępny: dobrowolny udział w VR Wellbeing Challenge, pięciominutowy pomiar bazowy i pięciominutowe doświadczenie; markery potwierdzone w zapisie, SCL, RMSSD i oddech (jeśli dostępny). Zobacz [protokół](protokol_biopac.md). Zmiany fizjologiczne nie dowodzą skuteczności klinicznej.
 - [ ] Dokumentacja PL i EN, rejestry licencji, znane ograniczenia i wyniki testów (zaliczono / nie zaliczono / nie testowano). Bez danych uczestników w repozytorium.
 
+- [ ] Końcowy katalog zawiera `main.py`, `pl/INSTRUKCJA.md`, `en/README.md`, `pl/LICENCJE_ZASOBOW.md`, `en/ASSETS_LICENSE.md` oraz wymagane legalne zasoby; potwierdzono zgodę autorów na publikację i prawa do redystrybucji.
+
 ## Oddanie
 Commit i push do tej samej gałęzi. Po zakończeniu testów oznacz dotychczasowy Pull Request jako Ready for review. Prowadzący sprawdza kod, zakres zmian, działanie i dokumentację oraz decyduje o scaleniu.
 

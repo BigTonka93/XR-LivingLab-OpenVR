@@ -20,4 +20,4 @@ Skopiuj katalog do własnego katalogu `experiences/students/<login-github>`. Dod
 
 W main.py ustaw `MARKER_MODE = 'OFF'`, `'TTL'` lub `'NDT'` (domyślnie OFF). Dla TTL ustaw sprawdzony `TTL_PORT`. Zobacz [protokół BIOPAC](../../docs/pl/protokol_biopac.md). Przypisania przycisków dotyczą Quest; operator może korzystać z klawiatury.
 
-Status: kod przejrzany; prowadzący potwierdził działanie VR przez Quest Link. Pozostałe testy desktopu, gogli, kontrolerów i BIOPAC oczekują na wykonanie.
+Status: działanie VR przez Quest Link potwierdzone. Pozostałe testy desktopu, gogli, kontrolerów i BIOPAC oczekują na wykonanie.

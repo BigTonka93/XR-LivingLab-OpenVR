@@ -20,4 +20,4 @@ Copy this folder into your individual directory `experiences/students/<github-lo
 
 Select `MARKER_MODE = 'OFF'`, `'TTL'` or `'NDT'` in main.py (OFF by default). For TTL, set the verified `TTL_PORT`. See the [BIOPAC protocol](../../docs/en/biopac_protocol.md). Controller bindings target Quest; the operator can use the keyboard as a fallback.
 
-Status: code reviewed; instructor reported successful VR operation via Quest Link. Remaining desktop, headset/controller and BIOPAC tests are pending.
+Status: VR operation via Quest Link confirmed. Remaining desktop, headset/controller and BIOPAC tests are pending.

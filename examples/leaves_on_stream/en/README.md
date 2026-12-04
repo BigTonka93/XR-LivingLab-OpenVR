@@ -18,4 +18,4 @@ Open [liscie_na_strumieniu_alpha_01.py](../liscie_na_strumieniu_alpha_01.py) in 
 
 Participant prompts in the shared script are in Polish; adapt them for the target group while preserving the exercise mechanism. The operator can use the keyboard in VR.
 
-BIOPAC is not yet integrated; see the [starter](../../../template/en/README.md). Research prototype, not a validated intervention. Desktop and headset execution after revision are not yet tested for this demo.
+BIOPAC is not yet integrated; see the [starter](../../../template/en/README.md). Research prototype, not a validated intervention. Desktop and headset execution are not yet tested for this demo.

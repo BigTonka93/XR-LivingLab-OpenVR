@@ -24,4 +24,4 @@ VR: optical hand tracking if supported, otherwise controllers in AUTO mode. Trig
 
 Stop if uncomfortable. This is not a clinically validated intervention. BIOPAC is not integrated; see the [starter](../../../template/en/README.md).
 
-Desktop and VR execution after revision are not yet tested for this demo. GPU-intensive stereo shaders require testing.
+Desktop and VR execution are not yet tested for this demo. GPU-intensive stereo shaders require testing.

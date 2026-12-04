@@ -24,4 +24,4 @@ VR: śledzenie optyczne dłoni, jeśli jest dostępne, w przeciwnym razie kontro
 
 Przerwij w razie dyskomfortu. To nie jest zwalidowana interwencja kliniczna. BIOPAC nie został zintegrowany; zobacz [szablon](../../../template/pl/INSTRUKCJA.md).
 
-Działanie tej demonstracji po zmianach w trybie desktop i VR nie zostało jeszcze przetestowane. Efekty stereoskopowe wymagają testów GPU.
+Działanie tej demonstracji w trybie desktop i VR nie zostało przetestowane. Efekty stereoskopowe wymagają testów GPU.

@@ -49,4 +49,4 @@ Kod wykorzystuje `biopacndt.AcqNdtQuickConnect()` oraz `insertGlobalEvent()`. Op
 
 W obu trybach używaj `marker(code, name)`. SPACE lub prawy spust wysyła marker testowy; ENTER lub A rozpoczyna sesję; E lub B kończy; R przerywa i resetuje; ESC ma zakończyć kolejkę impulsów TTL przed zamknięciem programu. Wymuszone zamknięcie może skrócić impuls. Błędy są jawne; program nie przełącza się automatycznie na inną metodę. Wpis w konsoli lub wywołanie sterownika nie dowodzi odbioru. Przed badaniem sprawdź wszystkie kody i czasy w rzeczywistym zapisie.
 
-Stopka BIOPAC znajduje się w szablonie. Dotychczasowe przykłady nie wysyłają tych markerów. Skopiuj lub dostosuj stopkę i sprawdź momenty zdarzeń w swoim doświadczeniu.
+Stopka BIOPAC znajduje się w szablonie. Przykłady nie wysyłają tych markerów. Skopiuj lub dostosuj stopkę i sprawdź momenty zdarzeń w swoim doświadczeniu.

@@ -27,7 +27,6 @@ Submit progress every week by pushing to your project branch and updating one dr
 
 - [Session 3 – complete experience beta](../docs/en/session_03_requirements.md)
 - [Session 4 – final application and evaluation](../docs/en/session_04_requirements.md)
-- [Stage 5 – final handover (if needed)](../docs/en/stage_05_requirements.md)
 
 ## Documentation
 
@@ -35,9 +34,8 @@ Submit progress every week by pushing to your project branch and updating one dr
 - [BIOPAC and Wellbeing Challenge protocol](../docs/en/biopac_protocol.md)
 - [Experience documentation template](../docs/en/experience_readme_template.md)
 - [Asset licensing template](../docs/en/assets_license_template.md)
-- [Repository audit](../docs/en/repository_audit.md)
 
-All three starting points implement desktop and OpenXR modes. The instructor reported successful VR operation via Quest Link on 4 December 2026; other hardware tests remain pending. Quest uses PC VR (Link or Air Link), not a standalone APK.
+All three starting points implement desktop and OpenXR modes. PC VR operation via Quest Link has been confirmed; other hardware configurations require testing. Gallery effects may be GPU intensive. BIOPAC markers are available in the starter. Quest uses PC VR (Link or Air Link), not a standalone APK.
 
 ## Licensing
 

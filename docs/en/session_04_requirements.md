@@ -14,6 +14,8 @@ Demonstrate the completed VR experience and test it on a shared workstation.
 - [ ] If equipment is available: voluntary VR Wellbeing Challenge, five-minute baseline and five-minute experience; verify markers in the recording, collect SCL, RMSSD and respiration if available. See the [protocol](biopac_protocol.md). Physiological changes do not demonstrate clinical efficacy.
 - [ ] Polish and English documentation, asset license registers, limitations and test results (PASS / FAIL / NOT TESTED). No participant data in GitHub.
 
+- [ ] Final project folder contains `main.py`, `pl/INSTRUKCJA.md`, `en/README.md`, `pl/LICENCJE_ZASOBOW.md`, `en/ASSETS_LICENSE.md` and necessary legal assets; author consent and redistribution rights are confirmed.
+
 ## Submission
 Commit and push to the same branch; after final testing, mark the existing PR ready for review. The instructor checks code, scope, functionality and documentation and decides whether to merge.
 

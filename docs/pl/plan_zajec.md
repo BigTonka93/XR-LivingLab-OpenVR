@@ -17,9 +17,6 @@ Co tydzień wykonaj commit i push do tej samej gałęzi projektu. W tym samym Pu
 
 - [Zajęcia 3 – wersja beta doświadczenia](wymagania_zajecia_03.md)
 - [Zajęcia 4 – gotowa aplikacja i ewaluacja](wymagania_zajecia_04.md)
-- [Etap 5 – końcowe przekazanie projektu (jeśli potrzebne)](wymagania_etap_05.md)
-
-Etap 5 nie jest dodatkowym obowiązkowym spotkaniem w ustalonym planie czterech ćwiczeń.
 
 ## Inspiracje projektowe
 

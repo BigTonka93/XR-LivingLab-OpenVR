@@ -27,7 +27,6 @@ Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pul
 
 - [Zajęcia 3 – wersja beta doświadczenia](../docs/pl/wymagania_zajecia_03.md)
 - [Zajęcia 4 – gotowa aplikacja i ewaluacja](../docs/pl/wymagania_zajecia_04.md)
-- [Etap 5 – końcowe przekazanie projektu (jeśli potrzebne)](../docs/pl/wymagania_etap_05.md)
 
 ## Dokumentacja
 
@@ -35,9 +34,8 @@ Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pul
 - [BIOPAC i protokół konkursu Wellbeing Challenge](../docs/pl/protokol_biopac.md)
 - [Wzór dokumentacji doświadczenia](../docs/pl/wzor_dokumentacji_doswiadczenia.md)
 - [Wzór rejestru licencji zasobów](../docs/pl/wzor_rejestru_licencji_zasobow.md)
-- [Przegląd repozytorium](../docs/pl/przeglad_repozytorium.md)
 
-Wszystkie trzy punkty wyjścia mają zaimplementowany tryb desktop i OpenXR. Prowadzący potwierdził działanie VR przez Quest Link 4 grudnia 2026 r.; pozostałe testy sprzętowe oczekują na wykonanie. Quest działa w trybie PC VR przez Link lub Air Link, a nie jako samodzielna aplikacja APK.
+Wszystkie trzy punkty wyjścia mają zaimplementowany tryb desktop i OpenXR. Działanie w trybie PC VR przez Quest Link zostało potwierdzone; pozostałe konfiguracje sprzętowe wymagają testów. Efekty galerii mogą obciążać GPU. Markery BIOPAC są dostępne w szablonie. Quest działa w trybie PC VR przez Link lub Air Link, a nie jako samodzielna aplikacja APK.
 
 ## Licencjonowanie
 

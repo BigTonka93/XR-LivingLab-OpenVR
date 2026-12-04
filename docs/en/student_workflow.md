@@ -17,9 +17,6 @@ Every week: commit and push to the same project branch; comment in the same PR w
 
 - [Session 3 – complete experience beta](session_03_requirements.md)
 - [Session 4 – final application and evaluation](session_04_requirements.md)
-- [Stage 5 – final handover (if needed)](stage_05_requirements.md)
-
-Stage 5 is not an additional compulsory meeting in the agreed four-session plan.
 
 ## Project inspiration
 

@@ -1,5 +1,3 @@
-[Wersja angielska](../en/README.md)
+# Liście na strumieniu
 
-# Przeniesiono
-
-Przykład referencyjny znajduje się teraz w [examples/leaves_on_stream](../../../examples/leaves_on_stream/pl/INSTRUKCJA.md).
+[Instrukcja przykładu](../../../examples/leaves_on_stream/pl/INSTRUKCJA.md) · [Wersja angielska](../en/README.md)
