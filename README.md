@@ -21,6 +21,8 @@ Open-source research and teaching prototypes using art and virtual reality to su
 
 Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](docs/student_workflow.md).
 
+[Environment ideas catalogue (Polish)](docs/environment_ideas.pl.md)
+
 ## Documentation
 
 - [Installation, OpenXR and testing](docs/vizard_resources.md)

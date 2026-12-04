@@ -13,6 +13,10 @@ Projekt indywidualny: około pięciominutowe doświadczenie w Vizardzie wykorzys
 
 Co tydzień wykonaj commit i push do tej samej gałęzi projektu. W tym samym Pull Requeście opisz zmiany, co działa, problemy i kolejne kroki. Nie czekaj do ostatnich zajęć. Prowadzący decyduje o scaleniu po kontroli zakresu zmian i ocenie działania.
 
+## Inspiracje projektowe
+
+Zobacz [24 propozycje środowisk](environment_ideas.pl.md): realistyczne i wykraczające poza realizm.
+
 ## Kontrola techniczna
 
 Zmieniać wolno wyłącznie ścieżki w `experiences/students/<login-github-małymi-literami>/`. W Files changed sprawdzamy wszystkie zmiany i obie ścieżki przenoszonych plików. Kontrola zakresu nie uruchamia kodu studenta. Nie scalaj zgłoszenia, jeśli kontrola nie przeszła lub nie została wykonana; człowiek nadal musi sprawdzić ścieżki i kod. Przed scaleniem sprawdź najnowszy commit. Nieznany kod testuj na odpowiednio odizolowanym stanowisku bez sekretów ani danych uczestników.

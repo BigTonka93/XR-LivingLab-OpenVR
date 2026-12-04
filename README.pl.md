@@ -21,6 +21,8 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 
 Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](docs/student_workflow.pl.md).
 
+[Katalog pomysłów na środowiska realistyczne i wykraczające poza realizm](docs/environment_ideas.pl.md)
+
 ## Dokumentacja
 
 - [Instalacja, OpenXR i testowanie](docs/vizard_resources.pl.md)
