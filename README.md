@@ -1,42 +1,5 @@
-[Polska wersja](README.pl.md)
-
 # XR Living Lab – Open VR Experiences
 
-Open-source research and teaching prototypes using art and virtual reality to support psychological well-being. XR Living Lab, Institute of Psychology, Polish Academy of Sciences (IP PAS).
+[Polski](pl/README.md) · [English](en/README.md)
 
-## Getting started
-
-1. Install [WorldViz Vizard 8.3.1](https://www.worldviz.com/vizard) on Windows. Run scripts in Vizard, not ordinary Python.
-2. Clone this repository or select **Code → Download ZIP** and extract the entire folder.
-3. Open an example script in the Vizard IDE, press F5 and choose Desktop or VR.
-4. Choose a starting point:
-
-| Example | Purpose |
-|---|---|
-| [Minimal starter](template/README.md) | Empty scene with landmarks and optional BIOPAC markers |
-| [Art Portal](examples/art_portal/README.md) | Gallery and perceptual effects |
-| [Leaves on a Stream](examples/leaves_on_stream/README.md) | Five-minute mindfulness and cognitive defusion exercise |
-
-5. Fork the repository and copy the chosen example or starter into your individual directory under [experiences/students/](experiences/students/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
-
-Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](docs/student_workflow.md).
-
-[Environment ideas catalogue (Polish)](docs/environment_ideas.pl.md)
-
-## Documentation
-
-- [Installation, OpenXR and testing](docs/vizard_resources.md)
-- [BIOPAC and Wellbeing Challenge protocol](docs/biopac_protocol.md)
-- [Experience documentation template](docs/experience_readme_template.md)
-- [Asset licensing template](docs/assets_license_template.md)
-- [Repository audit](docs/repository_audit.md)
-
-All three starting points implement desktop and OpenXR modes. The instructor reported successful VR operation via Quest Link on 4 December 2026; other hardware tests remain pending. Quest uses PC VR (Link or Air Link), not a standalone APK.
-
-## Licensing
-
-Code is licensed under GPL-3.0 (see [LICENSE](LICENSE)). Before redistribution, verify compatibility with the separately licensed proprietary Vizard runtime, including any required linking exception. Authors retain copyright; publication requires their informed agreement. Third-party assets have separate licenses and require redistribution rights. Do not upload participant data, license keys or proprietary SDK files.
-
-Research prototypes, not clinically validated interventions.
-
-The project is funded from the state budget by the Minister of Science and Higher Education under the Science for Society Development programme.
+[Experiences](experiences/students) · [Examples](examples) · [Template](template)
