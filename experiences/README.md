@@ -1,5 +1,7 @@
-# Student experiences / Doświadczenia studentów
+[Polska wersja](README.pl.md)
 
-Create one directory per team here. Copy a starting point from [examples/](../examples) or [template/](../template), rename entry script to main.py and include bilingual README.md and ASSETS_LICENSE.md. / Utwórz katalog zespołu. Skopiuj przykład z examples/ lub template/, zmień nazwę skryptu na main.py, dodaj dwujęzyczny README.md i ASSETS_LICENSE.md.
+# Student experiences
 
-See [contribution rules / zasady współpracy](../CONTRIBUTING.md). No participant data. / Bez danych uczestników.
+Create one directory per team here. Copy a starting point from [examples/](../README.md#getting-started) or [template/](../template/README.md). Rename the entry script to main.py and include separate English and Polish README and ASSETS_LICENSE files.
+
+See the [contribution rules](../CONTRIBUTING.md). Do not upload participant data.

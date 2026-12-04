@@ -1,32 +1,35 @@
-# Vizard setup and testing / Konfiguracja i testowanie Vizarda
+[Polska wersja](vizard_resources.pl.md)
 
-Install [Vizard 8](https://www.worldviz.com/vizard) on Windows; target version 8.3.1. Install separately; proprietary runtime is not included. Demo mode is subject to vendor limitations. / Zainstaluj Vizard 8 na Windows; wersja docelowa 8.3.1. Runtime instalujesz osobno, tryb demo podlega ograniczeniom producenta.
+# Vizard setup and testing
 
-**Desktop:** open the script in the IDE, F5, select Desktop; no headset or OpenXR runtime needed. / Otwórz skrypt w IDE, F5, wybierz Desktop; gogle i runtime OpenXR nie są potrzebne.
+Install [Vizard 8](https://www.worldviz.com/vizard) on Windows; target version 8.3.1. Install the proprietary runtime separately. Demo mode is subject to vendor limitations.
 
-**PC VR:** connect Quest 3 using Link/Air Link and set Meta Quest Link as active OpenXR runtime; for Vive use the appropriate active runtime (e.g. SteamVR). Start the PC VR session before F5, choose VR, check stereo and tracking. This is not a standalone Quest app. / Połącz Quest 3 przez Link/Air Link, ustaw aktywny runtime Meta Quest Link; dla Vive użyj odpowiedniego runtime (np. SteamVR). Uruchom sesję PC VR przed F5, wybierz VR, sprawdź stereo i tracking. To nie samodzielna aplikacja Quest.
+**Desktop:** open the script in the IDE, press F5 and select Desktop. No headset or OpenXR runtime is needed.
 
-If VR initialization fails, inspect the console; close the app and retry with Desktop if necessary. Fallback is not guaranteed after a runtime-level crash. / Przy błędzie VR sprawdź konsolę; w razie potrzeby zamknij aplikację i ponownie wybierz Desktop. Awaryjne przejście nie jest gwarantowane po awarii runtime.
+**PC VR:** connect Quest 3 using Link or Air Link and set Meta Quest Link as the active OpenXR runtime. For Vive, use an appropriate runtime (e.g. SteamVR). Start the PC VR session inside the headset before F5, select VR and check stereo and tracking. This is not a standalone Quest app.
 
-## Acceptance checks / Testy akceptacyjne
+If VR initialization fails, inspect the console. Error XR_ERROR_FORM_FACTOR_UNAVAILABLE (-35) means the runtime could not provide the requested headset; check whether the PC VR session is active. Close the app and retry in Desktop mode if needed. Fallback is not guaranteed after a runtime-level crash.
 
-| Check / Test | Expected / Oczekiwane |
+## Acceptance checks
+
+| Check | Expected result |
 |---|---|
-| Desktop without headset / Bez gogli | Scene renders; controls work / Scena i sterowanie działają |
-| VR with headset / Z goglami | Stereo, correct scale and floor, head tracking, controller actions / Stereo, skala, podłoga, śledzenie głowy i kontrolery |
-| Missing runtime / Brak runtime | Clear diagnostic; desktop fallback or manual restart / Komunikat; desktop lub restart |
-| Restart and stop / Restart i stop | ESC exits; F5 restarts; documented session controls work / ESC zamyka; F5 restartuje; sterowanie sesją działa |
-| Assets / Zasoby | No absolute paths required; fresh clone runs / Bez wymaganych ścieżek bezwzględnych; czysty klon działa |
-| BIOPAC off / BIOPAC wyłączony | Template runs without equipment / Szablon działa bez aparatury |
-| BIOPAC TTL and NDT / BIOPAC TTL i NDT | Instructor confirms events in recording; no false success / Prowadzący potwierdza markery w zapisie |
+| Desktop without headset | Scene renders and controls work |
+| VR with headset | Stereo, correct scale and floor level, head tracking and controller actions |
+| Missing runtime | Clear diagnostic; desktop fallback or manual restart |
+| Stop and restart | ESC exits; F5 restarts; documented session controls work |
+| Assets | Fresh clone runs without required absolute paths |
+| BIOPAC off | Starter runs without equipment |
+| BIOPAC TTL and NDT | Instructor confirms markers in the actual recording |
 
-Report actual device, Vizard version, PASS/FAIL/NOT TESTED. / Zapisz urządzenie, wersję, PASS/FAIL/NOT TESTED.
+Record actual device, Vizard version and result: PASS, FAIL or NOT TESTED.
 
-## Official documentation / Oficjalna dokumentacja
+## Official documentation
+
 - [OpenXR](https://docs.worldviz.com/vizard/latest/openxr.htm)
 - [Vizconnect](https://docs.worldviz.com/vizard/latest/vizconnect_introduction.htm)
-- [Dialogs / Okna wyboru](https://docs.worldviz.com/vizard/latest/vizinput_dialogs.htm)
-- [Procedural shapes / Kształty](https://docs.worldviz.com/vizard/latest/Vizshape.htm)
-- [Camera controls / Kamera](https://docs.worldviz.com/vizard/latest/vizcam.htm)
+- [Dialogs](https://docs.worldviz.com/vizard/latest/vizinput_dialogs.htm)
+- [Procedural shapes](https://docs.worldviz.com/vizard/latest/Vizshape.htm)
+- [Camera controls](https://docs.worldviz.com/vizard/latest/vizcam.htm)
 - [BIOPAC NDT](https://docs.worldviz.com/vizard/latest/Biopac_physiological_recording.htm)
-- [Examples / Przykłady](https://docs.worldviz.com/vizard/latest/Example_scripts.htm)
+- [Examples](https://docs.worldviz.com/vizard/latest/Example_scripts.htm)

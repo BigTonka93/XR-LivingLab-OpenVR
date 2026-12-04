@@ -1,14 +1,16 @@
-# Repository audit / Remanent repozytorium
+[Polska wersja](repository_audit.pl.md)
 
-2026-12-04. Static source review, not runtime validation. / Przegląd statyczny kodu, nie walidacja działania.
+# Repository audit
 
-| Item / Element | Before / Przed | Revised / Po |
+4 December 2026. Static source review; not full runtime validation.
+
+| Item | Before | Revised |
 |---|---|---|
-| Art Portal | OpenXR automatic, external gallery path / automatyczne OpenXR, zewnętrzny model | Startup choice; procedural gallery fallback / wybór trybu, proceduralna galeria |
-| Leaves / Liście | Desktop, missing Vizconnect config / brak konfiguracji VR | OpenXR startup and Quest input; moved to examples / OpenXR i kontroler; przeniesiono do examples |
-| Template / Szablon | README only / sam README | Minimal standalone scene, optional NDT markers / samodzielna scena, opcjonalne markery NDT |
-| Student docs / Instrukcje | Mixed languages, placeholder links / mieszane języki, odsyłacze do pustego szablonu | Parallel PL/EN and actual paths / równolegle PL/EN i rzeczywiste ścieżki |
+| Art Portal | Automatic OpenXR, external gallery path | Startup choice; procedural gallery fallback |
+| Leaves on a Stream | Desktop, missing Vizconnect configuration | OpenXR startup and Quest input; moved to examples |
+| Starter | README only | Standalone scene and optional OFF/TTL/NDT markers |
+| Student documentation | Mixed languages and placeholder links | Separate English and Polish files with language links |
 
-Known limitations / Ograniczenia: WorldViz runtime and hardware unavailable to the reviewer; all desktop/HMD/BIOPAC tests are NOT TESTED. Verify in class before use. / Brak dostępu do runtime i sprzętu; wszystkie testy desktop/HMD/BIOPAC NIE TESTOWANO. Zweryfikuj przed użyciem. Gallery effects may be GPU intensive; original assets optional and not distributed. / Efekty galerii mogą obciążać GPU; oryginalne zasoby opcjonalne i niedystrybuowane. BIOPAC markers implemented only in template, not the existing demos. / Markery BIOPAC tylko w szablonie, nie w istniejących demach.
+The instructor reported successful VR operation via Quest Link. This does not establish that all demos, controllers, Air Link or BIOPAC work. Other desktop/HMD/BIOPAC acceptance tests are pending.
 
-2026-12-04: Added selectable OFF/TTL/NDT transport in template/main.py. TTL uses configurable LPT I/O address and legacy vizparallel; compatibility, physical timing and receipt NOT TESTED. / Dodano wybór OFF/TTL/NDT; TTL używa konfigurowalnego adresu LPT i starszego vizparallel; zgodność, czasy i odbiór NIE TESTOWANO.
+Gallery effects may be GPU intensive; original assets are optional and not distributed. BIOPAC markers are implemented only in the starter. TTL uses a configurable LPT I/O address and legacy vizparallel; compatibility, physical timing and receipt remain untested.

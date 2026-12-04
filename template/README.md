@@ -1,21 +1,23 @@
-# Minimal Vizard starter / Minimalny szablon Vizard
+[Polska wersja](README.pl.md)
 
-Open [main.py](main.py) in Vizard 8.3.1 and press F5. Choose Desktop or VR. / Otwórz main.py w Vizard 8.3.1, F5, wybierz Desktop lub VR.
+# Minimal Vizard starter
 
-The scene contains only a floor, grid and three colored landmarks. No external files required. / Scena zawiera tylko podłogę, siatkę i trzy kolorowe punkty orientacyjne. Bez plików zewnętrznych.
+Open [main.py](main.py) in Vizard 8.3.1, press F5 and choose Desktop or VR.
 
-| Keyboard / Klawiatura | Quest controller / Kontroler | Action / Działanie |
+The scene contains a floor, grid and three colored landmarks. No external files are required.
+
+| Keyboard | Quest controller | Action |
 |---|---|---|
-| Arrows / Strzałki | Head movement / Ruch głowy | Look / Rozglądanie |
-| ENTER | A | Start 5-min timer / Start 5 min |
-| SPACE | Right trigger / Prawy spust | TEST marker / Znacznik testowy |
-| E | B | End / Koniec |
-| R | — | Abort/reset / Przerwij/reset |
-| HOME | — | Reset desktop view / Reset widoku |
-| ESC | — | Abort and exit / Przerwij i wyjdź |
+| Arrows | Head movement | Look |
+| ENTER | A | Start five-minute timer |
+| SPACE | Right trigger | TEST marker |
+| E | B | End |
+| R | — | Abort/reset |
+| HOME | — | Reset desktop view |
+| ESC | — | Abort and exit |
 
-Copy this folder into experiences/<team>; add your code between the scene section and BIOPAC footer. / Skopiuj katalog do experiences/<zespół>; dodaj kod w sekcji sceny przed stopką BIOPAC.
+Copy this folder into your team directory under experiences/. Add your code in the scene section before the BIOPAC footer.
 
-Select `MARKER_MODE = 'OFF'`, `'TTL'` or `'NDT'` in main.py (OFF by default); for TTL set the verified `TTL_PORT`. / Wybierz `MARKER_MODE = 'OFF'`, `'TTL'` lub `'NDT'` w main.py (domyślnie OFF); dla TTL ustaw sprawdzony `TTL_PORT`. See [protocol / protokół](../docs/biopac_protocol.md). Controller bindings target Quest; keyboard is the operator fallback. / BIOPAC domyślnie wyłączony; przyciski dotyczą Quest, klawiatura stanowi zapas dla operatora.
+Select `MARKER_MODE = 'OFF'`, `'TTL'` or `'NDT'` in main.py (OFF by default). For TTL, set the verified `TTL_PORT`. See the [BIOPAC protocol](../docs/biopac_protocol.md). Controller bindings target Quest; the operator can use the keyboard as a fallback.
 
-Status / Status: code reviewed against documentation; desktop, HMD and BIOPAC hardware tests pending / kod sprawdzony z dokumentacją; testy na sprzęcie oczekują.
+Status: code reviewed; instructor reported successful VR operation via Quest Link. Remaining desktop, headset/controller and BIOPAC tests are pending.
