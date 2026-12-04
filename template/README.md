@@ -16,6 +16,6 @@ The scene contains only a floor, grid and three colored landmarks. No external f
 
 Copy this folder into experiences/<team>; add your code between the scene section and BIOPAC footer. / Skopiuj katalog do experiences/<zespół>; dodaj kod w sekcji sceny przed stopką BIOPAC.
 
-BIOPAC is OFF by default; see [protocol / protokół](../docs/biopac_protocol.md). Controller bindings target Quest; keyboard is the operator fallback. / BIOPAC domyślnie wyłączony; przyciski dotyczą Quest, klawiatura stanowi zapas dla operatora.
+Select `MARKER_MODE = 'OFF'`, `'TTL'` or `'NDT'` in main.py (OFF by default); for TTL set the verified `TTL_PORT`. / Wybierz `MARKER_MODE = 'OFF'`, `'TTL'` lub `'NDT'` w main.py (domyślnie OFF); dla TTL ustaw sprawdzony `TTL_PORT`. See [protocol / protokół](../docs/biopac_protocol.md). Controller bindings target Quest; keyboard is the operator fallback. / BIOPAC domyślnie wyłączony; przyciski dotyczą Quest, klawiatura stanowi zapas dla operatora.
 
 Status / Status: code reviewed against documentation; desktop, HMD and BIOPAC hardware tests pending / kod sprawdzony z dokumentacją; testy na sprzęcie oczekują.

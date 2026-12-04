@@ -18,7 +18,7 @@ If VR initialization fails, inspect the console; close the app and retry with De
 | Restart and stop / Restart i stop | ESC exits; F5 restarts; documented session controls work / ESC zamyka; F5 restartuje; sterowanie sesją działa |
 | Assets / Zasoby | No absolute paths required; fresh clone runs / Bez wymaganych ścieżek bezwzględnych; czysty klon działa |
 | BIOPAC off / BIOPAC wyłączony | Template runs without equipment / Szablon działa bez aparatury |
-| BIOPAC on / BIOPAC włączony | Instructor confirms events in recording; no false success / Prowadzący potwierdza markery w zapisie |
+| BIOPAC TTL and NDT / BIOPAC TTL i NDT | Instructor confirms events in recording; no false success / Prowadzący potwierdza markery w zapisie |
 
 Report actual device, Vizard version, PASS/FAIL/NOT TESTED. / Zapisz urządzenie, wersję, PASS/FAIL/NOT TESTED.
 

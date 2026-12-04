@@ -10,3 +10,5 @@
 | Student docs / Instrukcje | Mixed languages, placeholder links / mieszane języki, odsyłacze do pustego szablonu | Parallel PL/EN and actual paths / równolegle PL/EN i rzeczywiste ścieżki |
 
 Known limitations / Ograniczenia: WorldViz runtime and hardware unavailable to the reviewer; all desktop/HMD/BIOPAC tests are NOT TESTED. Verify in class before use. / Brak dostępu do runtime i sprzętu; wszystkie testy desktop/HMD/BIOPAC NIE TESTOWANO. Zweryfikuj przed użyciem. Gallery effects may be GPU intensive; original assets optional and not distributed. / Efekty galerii mogą obciążać GPU; oryginalne zasoby opcjonalne i niedystrybuowane. BIOPAC markers implemented only in template, not the existing demos. / Markery BIOPAC tylko w szablonie, nie w istniejących demach.
+
+2026-12-04: Added selectable OFF/TTL/NDT transport in template/main.py. TTL uses configurable LPT I/O address and legacy vizparallel; compatibility, physical timing and receipt NOT TESTED. / Dodano wybór OFF/TTL/NDT; TTL używa konfigurowalnego adresu LPT i starszego vizparallel; zgodność, czasy i odbiór NIE TESTOWANO.

@@ -11,6 +11,7 @@ def start_display():
     choice = vizinput.choose('Display mode / Tryb wyswietlania',
                              ['Desktop / Monitor', 'VR / Gogle (OpenXR)'])
     viz.setMultiSample(4)
+    viz.setOption('viz.default_key.quit', 0)
     viz.go()
     hmd = None
     if choice == 1:
@@ -86,7 +87,10 @@ import vizshape
 import time
 
 # Configuration / Konfiguracja
-ENABLE_BIOPAC = False  # Enable only at the supervised lab station / tylko w laboratorium
+MARKER_MODE = 'OFF'     # 'OFF', 'TTL', 'NDT'
+TTL_PORT = None         # Verified LPT I/O address / Sprawdzony adres LPT
+TTL_PULSE_SECONDS = 0.2 # Pulse width / Szerokosc impulsu
+TTL_GAP_SECONDS = 0.05  # Zero interval / Przerwa w stanie 0
 SESSION_SECONDS = 300
 
 display = start_display()
@@ -128,35 +132,109 @@ for x,z,color in [(-2,3,[.8,.3,.3]),(0,4,[.3,.7,.4]),(2,3,[.3,.4,.8])]:
 # ----------------------------------
 
 # ----- BIOPAC FOOTER / STOPKA BIOPAC -----
-# Official WorldViz AcqKnowledge NDT API, software event markers (not TTL).
-# Oficjalne API NDT, programowe znaczniki zdarzen (nie TTL).
+# NDT: WorldViz biopacndt. TTL: physical parallel port via vizparallel.
+# NDT: zdarzenia sieciowe. TTL: fizyczny port LPT przez vizparallel.
+from collections import deque
+
 server = None
-if ENABLE_BIOPAC:
-    try:
+ttl = None
+marker_failed = False
+ttl_queue = deque()
+ttl_state = 'IDLE'
+ttl_deadline = 0.0
+
+def marker_error(exc):
+    global marker_failed, ttl_state
+    marker_failed = True
+    ttl_queue.clear()
+    ttl_state = 'IDLE'
+    print('MARKER ERROR / BLAD MARKERA:', MARKER_MODE, exc)
+    if ttl is not None:
+        try:
+            ttl.write(0, TTL_PORT)
+        except Exception as reset_error:
+            print('TTL ZERO FAILED / BLAD ZEROWANIA:', reset_error)
+
+if MARKER_MODE not in ('OFF', 'TTL', 'NDT'):
+    raise ValueError('MARKER_MODE must be OFF, TTL or NDT')
+
+try:
+    if MARKER_MODE == 'NDT':
         import biopacndt
         server = biopacndt.AcqNdtQuickConnect()
         if server is None:
-            raise RuntimeError('No server / Brak serwera')
-        print('BIOPAC connected / polaczono; verify recording / sprawdz rejestracje')
+            raise RuntimeError('No AcqKnowledge server / Brak serwera')
+    elif MARKER_MODE == 'TTL':
+        if type(TTL_PORT) is not int or TTL_PORT <= 0:
+            raise ValueError('Set verified TTL_PORT / Ustaw sprawdzony TTL_PORT')
+        if TTL_PULSE_SECONDS <= 0 or TTL_GAP_SECONDS <= 0:
+            raise ValueError('TTL times must be positive / Czasy TTL musza byc dodatnie')
+        import vizparallel
+        ttl = vizparallel
+        ttl.write(0, TTL_PORT)
+    print('MARKER MODE / TRYB:', MARKER_MODE, '(verify recording / sprawdz zapis)')
+except Exception as exc:
+    marker_error(exc)
+
+def ttl_tick():
+    # Serialize pulses and leave a zero gap / Kolejkuj impulsy i rozdzielaj zerem.
+    global ttl_state, ttl_deadline
+    if MARKER_MODE != 'TTL' or marker_failed:
+        return
+    now = time.monotonic()
+    try:
+        if ttl_state == 'HIGH' and now >= ttl_deadline:
+            ttl.write(0, TTL_PORT)
+            ttl_state = 'GAP'
+            ttl_deadline = time.monotonic() + TTL_GAP_SECONDS
+        elif ttl_state == 'GAP' and now >= ttl_deadline:
+            ttl_state = 'IDLE'
+        if ttl_state == 'IDLE' and ttl_queue:
+            code, name = ttl_queue.popleft()
+            ttl.write(code, TTL_PORT)
+            sent = time.monotonic()
+            ttl_state = 'HIGH'
+            ttl_deadline = sent + TTL_PULSE_SECONDS
+            print('TTL WRITE / ZAPIS', sent, code, name)
     except Exception as exc:
-        print('BIOPAC unavailable / niedostepny:', exc)
-        print('Console only / Tylko konsola')
+        marker_error(exc)
 
 def marker(code, name):
-    global server
-    print('MARKER', time.monotonic(), code, name)
-    if server is not None:
+    if type(code) is not int or not 1 <= code <= 255:
+        raise ValueError('Marker code must be 1..255 / Kod musi byc 1..255')
+    print('MARKER REQUEST / ZADANIE', time.monotonic(), MARKER_MODE, code, name)
+    if MARKER_MODE == 'OFF':
+        return
+    if marker_failed:
+        print('NOT SENT / NIE WYSLANO:', code, name)
+        return
+    if MARKER_MODE == 'NDT':
         try:
             server.insertGlobalEvent('stimulus', str(code), name)
         except Exception as exc:
-            print('BIOPAC SEND FAILED / BLAD WYSYLANIA:', exc)
-            server = None
+            marker_error(exc)
+    else:
+        ttl_queue.append((code, name))
+        if ttl_state == 'IDLE':
+            ttl_tick()
+        else:
+            print('TTL QUEUED / W KOLEJCE:', code, name)
+
+def marker_shutdown():
+    if MARKER_MODE == 'TTL' and ttl is not None:
+        if ttl_state == 'HIGH' or ttl_queue:
+            print('TTL interrupted / Przerwany impuls lub kolejka:', len(ttl_queue))
+        ttl_queue.clear()
+        try:
+            ttl.write(0, TTL_PORT)
+        except Exception as exc:
+            marker_error(exc)
 
 started = None
 
 def start():
     global started
-    if started is None:
+    if not closing and started is None:
         started = time.monotonic()
         marker(1,'START')
 
@@ -173,14 +251,22 @@ def abort():
         marker(4,'ABORT')
 
 def reset():
+    if closing:
+        return
     abort()
     home()
     marker(5,'RESET')
 
 def test_marker():
-    marker(3,'TEST')
+    if not closing:
+        marker(3,'TEST')
 
 def update():
+    ttl_tick()
+    if closing:
+        if marker_failed or (ttl_state == 'IDLE' and not ttl_queue):
+            viz.quit()
+        return
     look()
     buttons.update()
     if started is not None and time.monotonic() - started >= SESSION_SECONDS:
@@ -196,6 +282,24 @@ vizact.onkeydown(' ',test_marker)
 vizact.onkeydown('e',end)
 vizact.onkeydown('r',reset)
 vizact.onkeydown(viz.KEY_HOME,home)
-viz.callback(viz.EXIT_EVENT,abort)
+closing = False
+
+def request_exit():
+    global closing
+    if closing:
+        return
+    closing = True
+    abort()
+    # update() drains queued TTL pulses before quit / zakoncz impulsy przed wyjsciem.
+
+def on_exit():
+    # Forced close can truncate TTL; always try to reset to zero.
+    # Wymuszone zamkniecie moze skrocic impuls; sprobuj wyzerowac.
+    if not closing:
+        abort()
+    marker_shutdown()
+
+vizact.onkeydown(viz.KEY_ESCAPE, request_exit)
+viz.callback(viz.EXIT_EVENT,on_exit)
 vizact.onupdate(0,update)
 print('ENTER/A: START | SPACE/trigger: TEST | E/B: END | R: RESET | HOME: view | ESC: exit')
