@@ -1,4 +1,4 @@
-[Polska wersja](../pl/README.md)
+[Polska wersja](../pl/INSTRUKCJA.md)
 
 # Leaves on a Stream — alpha 0.1
 

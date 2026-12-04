@@ -1,4 +1,4 @@
-[Polska wersja](../pl/ASSETS_LICENSE.md)
+[Polska wersja](../pl/LICENCJE_ZASOBOW.md)
 
 # Assets
 

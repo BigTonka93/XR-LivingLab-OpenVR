@@ -1,4 +1,4 @@
-[English version](../en/ASSETS_LICENSE.md)
+[Wersja angielska](../en/ASSETS_LICENSE.md)
 
 # Zasoby
 

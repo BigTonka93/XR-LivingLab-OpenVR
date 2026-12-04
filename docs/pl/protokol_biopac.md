@@ -1,4 +1,4 @@
-[English version](../en/biopac_protocol.md)
+[Wersja angielska](../en/biopac_protocol.md)
 
 # Konkurs VR Wellbeing Challenge
 

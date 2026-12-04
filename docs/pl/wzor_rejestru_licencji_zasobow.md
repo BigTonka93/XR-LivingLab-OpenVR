@@ -1,4 +1,4 @@
-[English version](../en/assets_license_template.md)
+[Wersja angielska](../en/assets_license_template.md)
 
 # Rejestr zasobów
 

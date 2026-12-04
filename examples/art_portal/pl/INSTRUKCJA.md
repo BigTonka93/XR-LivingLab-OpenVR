@@ -1,4 +1,4 @@
-[English version](../en/README.md)
+[Wersja angielska](../en/README.md)
 
 # Portal sztuki 0.9
 
@@ -22,6 +22,6 @@ Umieść legalnie pozyskany gallery.osgb i zależności w `VizardEnvironments/wo
 
 VR: śledzenie optyczne dłoni, jeśli jest dostępne, w przeciwnym razie kontrolery w trybie AUTO. Spusty zmieniają efekt, A przełącza portal, B wzmacnia efekt, X resetuje rozmiar. Operator może korzystać z klawiatury.
 
-Przerwij w razie dyskomfortu. To nie jest zwalidowana interwencja kliniczna. BIOPAC nie został zintegrowany; zobacz [szablon](../../../template/pl/README.md).
+Przerwij w razie dyskomfortu. To nie jest zwalidowana interwencja kliniczna. BIOPAC nie został zintegrowany; zobacz [szablon](../../../template/pl/INSTRUKCJA.md).
 
 Działanie tej demonstracji po zmianach w trybie desktop i VR nie zostało jeszcze przetestowane. Efekty stereoskopowe wymagają testów GPU.

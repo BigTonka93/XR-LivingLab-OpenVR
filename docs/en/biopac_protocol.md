@@ -1,4 +1,4 @@
-[Polska wersja](../pl/biopac_protocol.md)
+[Polska wersja](../pl/protokol_biopac.md)
 
 # VR Wellbeing Challenge
 

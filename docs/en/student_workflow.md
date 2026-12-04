@@ -1,4 +1,4 @@
-[Polska wersja](../pl/student_workflow.md)
+[Polska wersja](../pl/plan_zajec.md)
 
 # Four practical sessions
 
@@ -12,6 +12,14 @@ Individual project: an approximately five-minute Vizard experience using art to 
 | 4. Evaluation | Run completed applications on a common station, test headset/desktop, assess usability and optional psychophysiology | Final code, documentation and license registers in en and pl subfolders, test results; ready-for-review PR |
 
 Every week: commit and push to the same project branch; comment in the same PR with changes, what works, problems and next steps. Do not wait until the last session. The instructor decides when to merge after the technical scope review and functional evaluation.
+
+## Detailed requirements
+
+- [Session 3 – complete experience beta](session_03_requirements.md)
+- [Session 4 – final application and evaluation](session_04_requirements.md)
+- [Stage 5 – final handover (if needed)](stage_05_requirements.md)
+
+Stage 5 is not an additional compulsory meeting in the agreed four-session plan.
 
 ## Project inspiration
 

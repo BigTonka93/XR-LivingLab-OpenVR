@@ -1,4 +1,4 @@
-<!-- For Polish, copy the template at .github/PULL_REQUEST_TEMPLATE/polish.md. -->
+<!-- For Polish, copy the template at .github/PULL_REQUEST_TEMPLATE/polski.md. -->
 
 ## GitHub login and project folder
 - Folder: `experiences/students/<your-lowercase-login>/`

@@ -1,4 +1,4 @@
-[English version](../en/vizard_resources.md)
+[Wersja angielska](../en/vizard_resources.md)
 
 # Konfiguracja i testowanie Vizarda
 

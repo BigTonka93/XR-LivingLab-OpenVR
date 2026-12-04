@@ -1,4 +1,4 @@
-[Polska wersja](../pl/README.md)
+[Polska wersja](../pl/INSTRUKCJA.md)
 
 # XR Living Lab – Open VR Experiences
 
@@ -22,6 +22,12 @@ Open-source research and teaching prototypes using art and virtual reality to su
 Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](../docs/en/student_workflow.md).
 
 [Environment ideas catalogue](../docs/en/environment_ideas.md)
+
+## Detailed requirements
+
+- [Session 3 – complete experience beta](../docs/en/session_03_requirements.md)
+- [Session 4 – final application and evaluation](../docs/en/session_04_requirements.md)
+- [Stage 5 – final handover (if needed)](../docs/en/stage_05_requirements.md)
 
 ## Documentation
 

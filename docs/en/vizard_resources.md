@@ -1,4 +1,4 @@
-[Polska wersja](../pl/vizard_resources.md)
+[Polska wersja](../pl/konfiguracja_i_testowanie_vizarda.md)
 
 # Vizard setup and testing
 

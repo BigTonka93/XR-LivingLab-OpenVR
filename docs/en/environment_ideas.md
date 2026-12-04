@@ -1,4 +1,4 @@
-[Polska wersja](../pl/environment_ideas.md)
+[Polska wersja](../pl/pomysly_na_srodowiska.md)
 
 # Ideas for individual VR experiences
 

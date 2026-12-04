@@ -1,4 +1,4 @@
-[English version](../en/repository_audit.md)
+[Wersja angielska](../en/repository_audit.md)
 
 # Przegląd repozytorium
 

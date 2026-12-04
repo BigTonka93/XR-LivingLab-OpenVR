@@ -1,4 +1,4 @@
-[Polska wersja](../pl/experience_readme_template.md)
+[Polska wersja](../pl/wzor_dokumentacji_doswiadczenia.md)
 
 # Experience title
 ## Authors

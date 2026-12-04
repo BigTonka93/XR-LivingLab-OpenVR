@@ -1,4 +1,4 @@
-[English version](../en/experience_readme_template.md)
+[Wersja angielska](../en/experience_readme_template.md)
 
 # Tytuł doświadczenia
 ## Autorzy
@@ -15,7 +15,7 @@
 - BIOPAC: NIE TESTOWANO
 ## Bezpieczeństwo i ograniczenia
 ## Zasoby i autorstwo
-Zobacz ASSETS_LICENSE.md.
+Zobacz LICENCJE_ZASOBOW.md.
 ## Licencja
 GPL-3.0 dla kodu źródłowego, z zastrzeżeniem sprawdzenia zgodności z licencją środowiska wykonawczego.
 

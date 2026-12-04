@@ -1,4 +1,4 @@
-[Polska wersja](../pl/assets_license_template.md)
+[Polska wersja](../pl/wzor_rejestru_licencji_zasobow.md)
 
 # Asset register
 

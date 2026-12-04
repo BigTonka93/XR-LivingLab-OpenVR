@@ -1,4 +1,4 @@
-[Polska wersja](../pl/repository_audit.md)
+[Polska wersja](../pl/przeglad_repozytorium.md)
 
 # Repository audit
 

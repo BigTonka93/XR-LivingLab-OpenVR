@@ -1,4 +1,4 @@
-[Polska wersja](../pl/README.md)
+[Polska wersja](../pl/INSTRUKCJA.md)
 
 # Experiences
 

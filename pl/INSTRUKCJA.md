@@ -1,4 +1,4 @@
-[English version](../en/README.md)
+[Wersja angielska](../en/README.md)
 
 # XR Living Lab – Otwarte doświadczenia VR
 
@@ -13,23 +13,29 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 
 | Przykład | Zastosowanie |
 |---|---|
-| [Minimalny szablon](../template/pl/README.md) | Pusta scena z punktami orientacyjnymi i opcjonalnymi markerami BIOPAC |
-| [Portal sztuki](../examples/art_portal/pl/README.md) | Galeria i efekty percepcyjne |
-| [Liście na strumieniu](../examples/leaves_on_stream/pl/README.md) | Pięciominutowe ćwiczenie uważności i defuzji poznawczej |
+| [Minimalny szablon](../template/pl/INSTRUKCJA.md) | Pusta scena z punktami orientacyjnymi i opcjonalnymi markerami BIOPAC |
+| [Portal sztuki](../examples/art_portal/pl/INSTRUKCJA.md) | Galeria i efekty percepcyjne |
+| [Liście na strumieniu](../examples/leaves_on_stream/pl/INSTRUKCJA.md) | Pięciominutowe ćwiczenie uważności i defuzji poznawczej |
 
-5. Skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/README.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](CONTRIBUTING.md).
+5. Skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/INSTRUKCJA.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](ZASADY_WSPOLPRACY.md).
 
-Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](../docs/pl/student_workflow.md).
+Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](../docs/pl/plan_zajec.md).
 
-[Katalog pomysłów na środowiska realistyczne i wykraczające poza realizm](../docs/pl/environment_ideas.md)
+[Katalog pomysłów na środowiska realistyczne i wykraczające poza realizm](../docs/pl/pomysly_na_srodowiska.md)
+
+## Wymagania na kolejne etapy
+
+- [Zajęcia 3 – wersja beta doświadczenia](../docs/pl/wymagania_zajecia_03.md)
+- [Zajęcia 4 – gotowa aplikacja i ewaluacja](../docs/pl/wymagania_zajecia_04.md)
+- [Etap 5 – końcowe przekazanie projektu (jeśli potrzebne)](../docs/pl/wymagania_etap_05.md)
 
 ## Dokumentacja
 
-- [Instalacja, OpenXR i testowanie](../docs/pl/vizard_resources.md)
-- [BIOPAC i protokół konkursu Wellbeing Challenge](../docs/pl/biopac_protocol.md)
-- [Wzór dokumentacji doświadczenia](../docs/pl/experience_readme_template.md)
-- [Wzór rejestru licencji zasobów](../docs/pl/assets_license_template.md)
-- [Przegląd repozytorium](../docs/pl/repository_audit.md)
+- [Instalacja, OpenXR i testowanie](../docs/pl/konfiguracja_i_testowanie_vizarda.md)
+- [BIOPAC i protokół konkursu Wellbeing Challenge](../docs/pl/protokol_biopac.md)
+- [Wzór dokumentacji doświadczenia](../docs/pl/wzor_dokumentacji_doswiadczenia.md)
+- [Wzór rejestru licencji zasobów](../docs/pl/wzor_rejestru_licencji_zasobow.md)
+- [Przegląd repozytorium](../docs/pl/przeglad_repozytorium.md)
 
 Wszystkie trzy punkty wyjścia mają zaimplementowany tryb desktop i OpenXR. Prowadzący potwierdził działanie VR przez Quest Link 4 grudnia 2026 r.; pozostałe testy sprzętowe oczekują na wykonanie. Quest działa w trybie PC VR przez Link lub Air Link, a nie jako samodzielna aplikacja APK.
 

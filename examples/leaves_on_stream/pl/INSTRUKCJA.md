@@ -1,4 +1,4 @@
-[English version](../en/README.md)
+[Wersja angielska](../en/README.md)
 
 # Liście na strumieniu – alfa 0.1
 
@@ -18,4 +18,4 @@ Otwórz [liscie_na_strumieniu_alpha_01.py](../liscie_na_strumieniu_alpha_01.py) 
 
 Instrukcje dla uczestnika we wspólnym skrypcie są po polsku. Dostosuj je do grupy docelowej, zachowując mechanizm ćwiczenia. Operator może korzystać z klawiatury w VR.
 
-BIOPAC nie został jeszcze zintegrowany; zobacz [szablon](../../../template/pl/README.md). Prototyp badawczy, nie zwalidowana interwencja. Działanie tej demonstracji po zmianach na monitorze i w goglach nie zostało jeszcze przetestowane.
+BIOPAC nie został jeszcze zintegrowany; zobacz [szablon](../../../template/pl/INSTRUKCJA.md). Prototyp badawczy, nie zwalidowana interwencja. Działanie tej demonstracji po zmianach na monitorze i w goglach nie zostało jeszcze przetestowane.

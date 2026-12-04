@@ -1,4 +1,4 @@
-[English version](../en/student_workflow.md)
+[Wersja angielska](../en/student_workflow.md)
 
 # Cztery ćwiczenia
 
@@ -13,9 +13,17 @@ Projekt indywidualny: około pięciominutowe doświadczenie w Vizardzie wykorzys
 
 Co tydzień wykonaj commit i push do tej samej gałęzi projektu. W tym samym Pull Requeście opisz zmiany, co działa, problemy i kolejne kroki. Nie czekaj do ostatnich zajęć. Prowadzący decyduje o scaleniu po kontroli zakresu zmian i ocenie działania.
 
+## Szczegółowe wymagania
+
+- [Zajęcia 3 – wersja beta doświadczenia](wymagania_zajecia_03.md)
+- [Zajęcia 4 – gotowa aplikacja i ewaluacja](wymagania_zajecia_04.md)
+- [Etap 5 – końcowe przekazanie projektu (jeśli potrzebne)](wymagania_etap_05.md)
+
+Etap 5 nie jest dodatkowym obowiązkowym spotkaniem w ustalonym planie czterech ćwiczeń.
+
 ## Inspiracje projektowe
 
-Zobacz [24 propozycje środowisk](environment_ideas.md): realistyczne i wykraczające poza realizm.
+Zobacz [24 propozycje środowisk](pomysly_na_srodowiska.md): realistyczne i wykraczające poza realizm.
 
 ## Kontrola techniczna
 
