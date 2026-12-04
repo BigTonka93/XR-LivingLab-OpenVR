@@ -13,6 +13,14 @@
 
 ## Autorzy i prawa
 
-Autorzy zachowują prawa autorskie. Publikacja wymaga świadomej zgody wszystkich autorów i uprawnienia do udzielenia licencji GPL-3.0 na kod. W razie potrzeby uzgodnij z prowadzącym niepubliczną ścieżkę zaliczenia.
+Udostępnienie własnego wkładu na wolnej licencji GPL-3.0 nie oznacza przeniesienia praw autorskich na XR Living Lab, Instytut Psychologii PAN ani innych użytkowników. Zachowujesz przysługujące Ci prawa autorskie, w tym niezbywalne prawo do autorstwa i wyboru sposobu oznaczenia utworu (art. 16 [ustawy o prawie autorskim i prawach pokrewnych](https://eli.gov.pl/eli/DU/2025/24/ogl)).
+
+Inni mogą korzystać z kodu, modyfikować go i rozpowszechniać, również komercyjnie, na warunkach [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). Przy rozpowszechnianiu muszą zachować wymagane informacje o prawach autorskich i licencji; rozpowszechniane wersje zmodyfikowane muszą zawierać oznaczenie zmian i ich datę oraz pozostawać na GPL-3.0 w zakresie wymaganym przez licencję. Nie wolno przypisywać sobie autorstwa cudzego wkładu. Zalecamy również cytowanie projektu i podanie odsyłacza do oryginału; preferowany format cytowania nie jest dodatkowym warunkiem GPL.
+
+Możesz prezentować własny wkład w portfolio i CV oraz rozwijać go po zakończeniu zajęć, z poszanowaniem praw innych autorów i licencji wykorzystanych materiałów. Udzielone wcześniej uprawnienia na GPL-3.0 pozostają w mocy zgodnie z jej warunkami.
+
+W obu wersjach dokumentacji projektu podaj autora lub autorów (nazwisko, pseudonim albo wybrane oznaczenie respektujące anonimowość), rok, tytuł, licencję, adres oryginału i preferowany sposób cytowania. W kodzie własnego autorstwa umieść informację o prawach autorskich i licencji; zachowaj istniejące oznaczenia cudzych wkładów.
+
+Publikacja wymaga świadomej zgody wszystkich autorów i uprawnienia do udzielenia licencji GPL-3.0 na kod. W razie potrzeby uzgodnij z prowadzącym niepubliczną ścieżkę zaliczenia.
 
 Własne materiały artystyczne można udostępniać na CC BY-SA 4.0, a dokumentację na CC BY 4.0, po wyraźnym oznaczeniu. Zasoby osób trzecich wymagają prawa do redystrybucji. Nie publikuj danych identyfikujących uczestników, zastrzeżonych plików SDK ani kluczy licencyjnych. Przed publikacją sprawdź zgodność z licencją Vizarda.

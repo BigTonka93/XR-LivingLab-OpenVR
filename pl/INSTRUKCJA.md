@@ -37,6 +37,14 @@ Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pul
 
 Wszystkie trzy punkty wyjścia mają zaimplementowany tryb desktop i OpenXR. Działanie w trybie PC VR przez Quest Link zostało potwierdzone; pozostałe konfiguracje sprzętowe wymagają testów. Efekty galerii mogą obciążać GPU. Markery BIOPAC są dostępne w szablonie. Quest działa w trybie PC VR przez Link lub Air Link, a nie jako samodzielna aplikacja APK.
 
+## Autorstwo i prawa autorskie studentów
+
+Udostępnienie własnego wkładu na wolnej licencji GPL-3.0 nie oznacza przeniesienia praw autorskich na XR Living Lab, Instytut Psychologii PAN ani innych użytkowników. Zachowujesz przysługujące Ci prawa autorskie, w tym niezbywalne prawo do autorstwa i wyboru sposobu oznaczenia utworu (art. 16 [ustawy o prawie autorskim i prawach pokrewnych](https://eli.gov.pl/eli/DU/2025/24/ogl)).
+
+Inni mogą korzystać z kodu, modyfikować go i rozpowszechniać, również komercyjnie, na warunkach [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). Przy rozpowszechnianiu muszą zachować wymagane informacje o prawach autorskich i licencji; rozpowszechniane wersje zmodyfikowane muszą zawierać oznaczenie zmian i ich datę oraz pozostawać na GPL-3.0 w zakresie wymaganym przez licencję. Nie wolno przypisywać sobie autorstwa cudzego wkładu. Zalecamy również cytowanie projektu i podanie odsyłacza do oryginału; preferowany format cytowania nie jest dodatkowym warunkiem GPL.
+
+Możesz prezentować własny wkład w portfolio i CV oraz rozwijać go po zakończeniu zajęć, z poszanowaniem praw innych autorów i licencji wykorzystanych materiałów. Udzielone wcześniej uprawnienia na GPL-3.0 pozostają w mocy zgodnie z jej warunkami.
+
 ## Licencjonowanie
 
 Kod jest objęty licencją GPL-3.0 (zob. [LICENSE](../LICENSE)). Przed dystrybucją sprawdź zgodność z odrębnie licencjonowanym środowiskiem Vizard, w tym ewentualną konieczność wyjątku dotyczącego łączenia. Autorzy zachowują prawa autorskie; publikacja wymaga ich świadomej zgody. Zasoby zewnętrzne mają odrębne licencje i wymagają prawa do redystrybucji. Nie publikuj danych uczestników, kluczy licencyjnych ani zastrzeżonych plików SDK.

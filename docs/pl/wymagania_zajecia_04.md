@@ -16,6 +16,8 @@ Przedstawić działające, ukończone doświadczenie VR i poddać je testom na w
 
 - [ ] Końcowy katalog zawiera `main.py`, `pl/INSTRUKCJA.md`, `en/README.md`, `pl/LICENCJE_ZASOBOW.md`, `en/ASSETS_LICENSE.md` oraz wymagane legalne zasoby; potwierdzono zgodę autorów na publikację i prawa do redystrybucji.
 
+- [ ] Obie wersje dokumentacji zawierają dane autorstwa zgodne z wyborem autora, rok, tytuł, licencję, adres oryginału i preferowany sposób cytowania. W kodzie zachowano informacje o prawach autorskich i licencjach.
+
 ## Oddanie
 Commit i push do tej samej gałęzi. Po zakończeniu testów oznacz dotychczasowy Pull Request jako Ready for review. Prowadzący sprawdza kod, zakres zmian, działanie i dokumentację oraz decyduje o scaleniu.
 

@@ -13,6 +13,14 @@
 
 ## Authors and rights
 
-Authors retain copyright. Public release requires informed agreement from all authors and the right to license contributed code under GPL-3.0. Agree on a non-public assessment alternative with the instructor if needed.
+Releasing your own contribution under the free GPL-3.0 license does not transfer copyright to XR Living Lab, the Institute of Psychology of the Polish Academy of Sciences, or other users. You retain the rights you hold, including the inalienable right of authorship and the choice of how your work is credited under Article 16 of the [Polish Copyright and Related Rights Act](https://eli.gov.pl/eli/DU/2025/24/ogl).
+
+Others may use, modify and distribute the code, including commercially, under the [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). Distribution requires preserving the applicable copyright and license notices; distributed modified versions must identify changes and their dates and remain under GPL-3.0 to the extent required by the license. Do not claim authorship of someone else's contribution. We also encourage citing the project and linking to the original; the preferred citation format is not an additional GPL condition.
+
+You may showcase your own contribution in your portfolio and CV and continue developing it after the course, respecting other authors' rights and the licenses of incorporated materials. Rights previously granted under GPL-3.0 remain effective subject to its terms.
+
+In both documentation versions, identify the author(s) (name, pseudonym or an identifier respecting the choice of anonymity), year, title, license, original project URL and preferred citation. Add copyright and license notices to your own source code and preserve existing notices for other contributions.
+
+Public release requires informed agreement from all authors and the right to license contributed code under GPL-3.0. Agree on a non-public assessment alternative with the instructor if needed.
 
 Own art may be licensed CC BY-SA 4.0 and documentation CC BY 4.0 with explicit notices. Third-party assets require redistribution permission. No identifiable participant data, proprietary SDK files or license keys may be uploaded. Verify Vizard license compatibility before publication.

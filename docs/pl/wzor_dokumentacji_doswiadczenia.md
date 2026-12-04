@@ -1,7 +1,16 @@
 [Wersja angielska](../en/experience_readme_template.md)
 
 # Tytuł doświadczenia
-## Autorzy
+## Autorstwo i cytowanie
+- Autorzy (imię i nazwisko, pseudonim lub oznaczenie respektujące anonimowość):
+- Rok powstania:
+- Tytuł projektu:
+- Adres oryginalnego projektu:
+- Licencja kodu: GPL-3.0
+- Preferowany sposób cytowania: Autor (rok). *Tytuł projektu* [Doświadczenie VR, wersja]. XR Living Lab, IP PAN. URL.
+- Informacja o wkładzie własnym i wykorzystanych wcześniejszych pracach:
+
+Autorzy zachowują prawa autorskie do własnego wkładu. Zobacz [zasady współpracy i autorstwa](../../pl/ZASADY_WSPOLPRACY.md).
 ## Cel i mechanizm psychologiczny
 ## Źródła naukowe
 ## Element artystyczny i jego funkcja

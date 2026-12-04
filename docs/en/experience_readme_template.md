@@ -1,7 +1,16 @@
 [Polska wersja](../pl/wzor_dokumentacji_doswiadczenia.md)
 
 # Experience title
-## Authors
+## Authorship and citation
+- Author(s) (name, pseudonym or identifier respecting anonymity):
+- Year:
+- Project title:
+- Original project URL:
+- Code license: GPL-3.0
+- Preferred citation: Author (year). *Project title* [VR experience, version]. XR Living Lab, IP PAS. URL.
+- Original contributions and reused work:
+
+Authors retain copyright in their own contributions. See the [contribution and authorship rules](../../en/CONTRIBUTING.md).
 ## Psychological objective and mechanism
 ## Scientific references
 ## Artistic component and function

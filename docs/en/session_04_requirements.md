@@ -16,6 +16,8 @@ Demonstrate the completed VR experience and test it on a shared workstation.
 
 - [ ] Final project folder contains `main.py`, `pl/INSTRUKCJA.md`, `en/README.md`, `pl/LICENCJE_ZASOBOW.md`, `en/ASSETS_LICENSE.md` and necessary legal assets; author consent and redistribution rights are confirmed.
 
+- [ ] Both documentation versions contain the author's chosen credit, year, title, license, original project URL and preferred citation. Copyright and license notices are preserved in source code.
+
 ## Submission
 Commit and push to the same branch; after final testing, mark the existing PR ready for review. The instructor checks code, scope, functionality and documentation and decides whether to merge.
 
