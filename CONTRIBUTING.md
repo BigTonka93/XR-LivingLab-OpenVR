@@ -1,14 +1,15 @@
 [Polska wersja](CONTRIBUTING.pl.md)
 
-# Contribution rules
+# Individual student projects
 
-1. Fork the repository and create a branch for your team.
-2. Copy [Art Portal](examples/art_portal/README.md), [Leaves on a Stream](examples/leaves_on_stream/README.md) or the [minimal starter](template/README.md) into `experiences/<team-name>`. Keep the original examples unchanged.
-3. Rename the entry script to `main.py`. Include separate English and Polish documentation files: `README.md`, `README.pl.md`, `ASSETS_LICENSE.md`, `ASSETS_LICENSE.pl.md`, and the necessary legally acquired assets. Use the [experience template](docs/experience_readme_template.md) and [asset register](docs/assets_license_template.md).
-4. Design an approximately five-minute art-based microexperience. Explain its psychological mechanism, artistic component and hypothesis.
-5. Provide desktop mode without a headset, a startup choice for PC VR, relative paths, a stop/restart procedure and optional markers. BIOPAC must not be required.
-6. Run the [acceptance tests](docs/vizard_resources.md). Report PASS, FAIL or NOT TESTED separately for desktop, VR and BIOPAC.
-7. Open a pull request using the [English template](.github/pull_request_template.md) or copy the [Polish template](.github/PULL_REQUEST_TEMPLATE/polish.md). The instructor reviews code, documentation and rights.
+1. Fork the repository to your personal GitHub account, clone your fork and create a project branch.
+2. Create exactly one personal directory: `experiences/students/<github-login>` (lowercase login, matching your GitHub account). Copy the [starter](template/README.md) or an [example](README.md#getting-started) into it. Never modify files outside your directory.
+3. Rename the entry script to `main.py`. Include separate English and Polish README and ASSETS_LICENSE files and legally acquired assets. Use the [experience template](docs/experience_readme_template.md) and [asset register](docs/assets_license_template.md).
+4. Open one draft pull request from your fork's project branch to the upstream main branch. Check Files changed: every changed path, including any rename source, must be inside your directory. A pull request targets a branch, not a folder.
+5. Every week commit and push progress to the same branch. Update the same pull request with a short summary, test results and next steps. Sync with upstream as needed without editing shared files.
+6. Build a roughly five-minute art-based experience. Support desktop without headset, startup choice for PC VR, relative paths, safe stop/restart and optional markers. BIOPAC must not be required.
+7. Follow the [four-session plan](docs/student_workflow.md) and [acceptance tests](docs/vizard_resources.md). After the final test, mark the pull request ready for review.
+8. The technical review checks the changed paths and repository integrity. The instructor evaluates the running experience, psychological design and documentation and decides whether to merge. Never merge your own submission. A passing path check is not functional or clinical validation.
 
 ## Authors and rights
 

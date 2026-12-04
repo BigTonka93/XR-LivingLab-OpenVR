@@ -1,5 +1,11 @@
 <!-- Wersja angielska znajduje się w .github/pull_request_template.md. -->
 
+## Login GitHub i katalog projektu
+- Katalog: `experiences/students/<twój-login-małymi-literami>/`
+- Tydzień/zajęcia:
+- Postęp, problemy i kolejne kroki:
+- [ ] Wszystkie zmiany dotyczą wyłącznie mojego katalogu (także ścieżki źródłowe przeniesień)
+
 ## Doświadczenie i autorzy
 ## Mechanizm psychologiczny i sztuka
 ## Testy

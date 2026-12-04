@@ -16,7 +16,7 @@ Scena zawiera podłogę, siatkę i trzy kolorowe punkty orientacyjne. Nie wymaga
 | HOME | — | Przywrócenie widoku na monitorze |
 | ESC | — | Przerwanie i zamknięcie |
 
-Skopiuj katalog do własnego katalogu zespołu w experiences/. Dodaj kod w sekcji sceny przed stopką BIOPAC.
+Skopiuj katalog do własnego katalogu `experiences/students/<login-github>`. Dodaj kod w sekcji sceny przed stopką BIOPAC.
 
 W main.py ustaw `MARKER_MODE = 'OFF'`, `'TTL'` lub `'NDT'` (domyślnie OFF). Dla TTL ustaw sprawdzony `TTL_PORT`. Zobacz [protokół BIOPAC](../docs/biopac_protocol.pl.md). Przypisania przycisków dotyczą Quest; operator może korzystać z klawiatury.
 

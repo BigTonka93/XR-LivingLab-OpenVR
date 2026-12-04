@@ -1,14 +1,15 @@
 [English version](CONTRIBUTING.md)
 
-# Zasady współpracy
+# Projekty indywidualne studentów
 
-1. Utwórz fork repozytorium i osobną gałąź zespołu.
-2. Skopiuj [Portal sztuki](examples/art_portal/README.pl.md), [Liście na strumieniu](examples/leaves_on_stream/README.pl.md) lub [minimalny szablon](template/README.pl.md) do `experiences/<nazwa-zespołu>`. Nie zmieniaj oryginalnych przykładów.
-3. Zmień nazwę skryptu uruchomieniowego na `main.py`. Dodaj osobne pliki dokumentacji w obu językach: `README.md`, `README.pl.md`, `ASSETS_LICENSE.md`, `ASSETS_LICENSE.pl.md` oraz potrzebne legalnie pozyskane zasoby. Korzystaj ze [wzoru dokumentacji](docs/experience_readme_template.pl.md) i [rejestru zasobów](docs/assets_license_template.pl.md).
-4. Zaprojektuj około pięciominutowe mikrodoświadczenie wykorzystujące sztukę. Opisz mechanizm psychologiczny, funkcję sztuki i hipotezę.
-5. Zapewnij tryb desktop bez gogli, wybór trybu PC VR przy uruchomieniu, ścieżki względne, możliwość przerwania i restartu oraz opcjonalne markery. BIOPAC nie może być wymagany do uruchomienia.
-6. Wykonaj [testy akceptacyjne](docs/vizard_resources.pl.md). Osobno podaj wynik dla desktopu, VR i BIOPAC: zaliczono, nie zaliczono lub nie testowano.
-7. Otwórz Pull Request, kopiując [polski szablon](.github/PULL_REQUEST_TEMPLATE/polish.md) lub korzystając z [angielskiego szablonu](.github/pull_request_template.md). Prowadzący sprawdzi kod, dokumentację i prawa do materiałów.
+1. Utwórz fork repozytorium na swoim osobistym koncie GitHub, sklonuj go i utwórz gałąź projektu.
+2. Utwórz dokładnie jeden własny katalog: `experiences/students/<login-github>` (login małymi literami, zgodny z kontem GitHub). Skopiuj do niego [szablon](template/README.pl.md) lub [przykład](README.pl.md#jak-zacząć). Nie zmieniaj plików poza swoim katalogiem.
+3. Zmień nazwę skryptu uruchomieniowego na `main.py`. Dodaj osobne polskie i angielskie pliki README i ASSETS_LICENSE oraz legalnie pozyskane zasoby. Korzystaj ze [wzoru dokumentacji](docs/experience_readme_template.pl.md) i [rejestru zasobów](docs/assets_license_template.pl.md).
+4. Otwórz jeden roboczy Pull Request (Draft) ze swojej gałęzi w forku do gałęzi main głównego repozytorium. W zakładce Files changed sprawdź, czy wszystkie zmiany, również ścieżki źródłowe przenoszonych plików, dotyczą wyłącznie Twojego katalogu. Pull Request kieruje się do gałęzi, nie do folderu.
+5. Co tydzień wykonaj commit i push postępu do tej samej gałęzi. Zaktualizuj ten sam Pull Request krótkim opisem zmian, testów i kolejnych kroków. W razie potrzeby synchronizuj fork bez edycji wspólnych plików.
+6. Stwórz około pięciominutowe doświadczenie wykorzystujące sztukę. Zapewnij desktop bez gogli, wybór PC VR przy starcie, ścieżki względne, bezpieczne przerwanie i restart oraz opcjonalne markery. BIOPAC nie może być wymagany.
+7. Zrealizuj [plan czterech zajęć](docs/student_workflow.pl.md) i [testy akceptacyjne](docs/vizard_resources.pl.md). Po końcowym teście oznacz Pull Request jako Ready for review.
+8. Kontrola techniczna sprawdza ścieżki zmian i integralność repozytorium. Prowadzący ocenia działające doświadczenie, projekt psychologiczny i dokumentację oraz decyduje o scaleniu. Nie scalaj własnego zgłoszenia. Zaliczenie kontroli ścieżek nie oznacza potwierdzenia działania ani skuteczności klinicznej.
 
 ## Autorzy i prawa
 

@@ -17,7 +17,9 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 | [Portal sztuki](examples/art_portal/README.pl.md) | Galeria i efekty percepcyjne |
 | [Liście na strumieniu](examples/leaves_on_stream/README.pl.md) | Pięciominutowe ćwiczenie uważności i defuzji poznawczej |
 
-5. Skopiuj wybrany przykład lub szablon do katalogu swojego zespołu w [experiences/](experiences/README.pl.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](CONTRIBUTING.pl.md).
+5. Utwórz fork repozytorium i skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](experiences/students/README.pl.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](CONTRIBUTING.pl.md).
+
+Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](docs/student_workflow.pl.md).
 
 ## Dokumentacja
 

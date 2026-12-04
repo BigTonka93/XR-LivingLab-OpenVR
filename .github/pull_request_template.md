@@ -1,5 +1,11 @@
 <!-- For Polish, copy the template at .github/PULL_REQUEST_TEMPLATE/polish.md. -->
 
+## GitHub login and project folder
+- Folder: `experiences/students/<your-lowercase-login>/`
+- Week/session:
+- Progress, problems and next steps:
+- [ ] All changed paths are inside my own folder (including rename sources)
+
 ## Experience and authors
 ## Psychological mechanism and art
 ## Tests

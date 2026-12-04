@@ -16,7 +16,7 @@ The scene contains a floor, grid and three colored landmarks. No external files 
 | HOME | — | Reset desktop view |
 | ESC | — | Abort and exit |
 
-Copy this folder into your team directory under experiences/. Add your code in the scene section before the BIOPAC footer.
+Copy this folder into your individual directory `experiences/students/<github-login>`. Add your code in the scene section before the BIOPAC footer.
 
 Select `MARKER_MODE = 'OFF'`, `'TTL'` or `'NDT'` in main.py (OFF by default). For TTL, set the verified `TTL_PORT`. See the [BIOPAC protocol](../docs/biopac_protocol.md). Controller bindings target Quest; the operator can use the keyboard as a fallback.
 

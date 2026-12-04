@@ -1,7 +1,5 @@
 [English version](README.md)
 
-# Doświadczenia studentów
+# Doświadczenia
 
-Utwórz tutaj osobny katalog dla każdego zespołu. Skopiuj punkt wyjścia z [przykładów](../README.pl.md#jak-zacząć) lub [szablonu](../template/README.pl.md). Zmień nazwę skryptu uruchomieniowego na main.py i dodaj osobne polskie oraz angielskie pliki README i ASSETS_LICENSE.
-
-Zobacz [zasady współpracy](../CONTRIBUTING.pl.md). Nie publikuj danych uczestników.
+Wszystkie indywidualne projekty studentów trafiają do [students/](students/README.pl.md). Przestrzegaj [zasad współpracy](../CONTRIBUTING.pl.md). Nie zmieniaj indeksu kolekcji ani katalogów innych studentów. Nie publikuj danych uczestników.

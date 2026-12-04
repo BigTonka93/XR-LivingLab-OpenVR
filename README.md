@@ -17,7 +17,9 @@ Open-source research and teaching prototypes using art and virtual reality to su
 | [Art Portal](examples/art_portal/README.md) | Gallery and perceptual effects |
 | [Leaves on a Stream](examples/leaves_on_stream/README.md) | Five-minute mindfulness and cognitive defusion exercise |
 
-5. Copy the chosen example or starter into your own team directory under [experiences/](experiences/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
+5. Fork the repository and copy the chosen example or starter into your individual directory under [experiences/students/](experiences/students/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
+
+Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](docs/student_workflow.md).
 
 ## Documentation
 

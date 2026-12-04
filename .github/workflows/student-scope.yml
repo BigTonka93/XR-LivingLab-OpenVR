@@ -1,0 +1,54 @@
+name: Student folder review
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+permissions:
+  pull-requests: read
+jobs:
+  student-scope:
+    name: student-scope
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Validate changed paths without checking out student code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, sys, urllib.request
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as stream:
+              event = json.load(stream)
+          pr = event["pull_request"]
+          repo = event["repository"]["full_name"]
+          author = pr["user"]["login"].lower()
+          source = pr["head"].get("repo")
+          if not source or source["full_name"].lower() == repo.lower():
+              sys.exit("Not a student fork. Maintainer review required.")
+          if source["owner"]["login"].lower() != author or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,38}", author):
+              sys.exit("Fork owner must match the pull request author.")
+          prefix = "experiences/students/" + author + "/"
+          def get(path):
+              req = urllib.request.Request(os.environ["GITHUB_API_URL"] + path, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+          route = "/repos/" + repo + "/pulls/" + str(pr["number"])
+          current = get(route)
+          if current["head"]["sha"] != pr["head"]["sha"]:
+              sys.exit("Newer commit exists; rerun review.")
+          count = current["changed_files"]
+          if not 0 < count <= 3000:
+              sys.exit("Empty or too large to verify.")
+          seen = []
+          for page in range(1, (count + 99)//100 + 1):
+              seen.extend(get(route + "/files?per_page=100&page=" + str(page)))
+          if len(seen) != count or len({f["filename"] for f in seen}) != count:
+              sys.exit("Incomplete or inconsistent file list.")
+          for f in seen:
+              for path in [f["filename"]] + ([f["previous_filename"]] if "previous_filename" in f else []):
+                  if not path.startswith(prefix) or any(p in ("", ".", "..") for p in path.split("/")):
+                      sys.exit("Change outside assigned folder: " + repr(path))
+          if get(route)["head"]["sha"] != pr["head"]["sha"]:
+              sys.exit("Head changed during review.")
+          print("PASS:", count, "changed files within", prefix)
+          PY
