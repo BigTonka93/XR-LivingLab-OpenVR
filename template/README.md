@@ -1,5 +1,21 @@
-# Reference Vizard experience
+# Minimal Vizard starter / Minimalny szablon Vizard
 
-Status: awaiting the original tested application. No executable reference code has been published yet.
+Open [main.py](main.py) in Vizard 8.3.1 and press F5. Choose Desktop or VR. / Otwórz main.py w Vizard 8.3.1, F5, wybierz Desktop lub VR.
 
-Expected entry point: main.py. The reference must run in desktop mode without a headset and offer Desktop/VR selection when a supported headset is available. Include relative asset paths, controls, runtime version, and test results. Only redistributable assets may be included.
+The scene contains only a floor, grid and three colored landmarks. No external files required. / Scena zawiera tylko podłogę, siatkę i trzy kolorowe punkty orientacyjne. Bez plików zewnętrznych.
+
+| Keyboard / Klawiatura | Quest controller / Kontroler | Action / Działanie |
+|---|---|---|
+| Arrows / Strzałki | Head movement / Ruch głowy | Look / Rozglądanie |
+| ENTER | A | Start 5-min timer / Start 5 min |
+| SPACE | Right trigger / Prawy spust | TEST marker / Znacznik testowy |
+| E | B | End / Koniec |
+| R | — | Abort/reset / Przerwij/reset |
+| HOME | — | Reset desktop view / Reset widoku |
+| ESC | — | Abort and exit / Przerwij i wyjdź |
+
+Copy this folder into experiences/<team>; add your code between the scene section and BIOPAC footer. / Skopiuj katalog do experiences/<zespół>; dodaj kod w sekcji sceny przed stopką BIOPAC.
+
+BIOPAC is OFF by default; see [protocol / protokół](../docs/biopac_protocol.md). Controller bindings target Quest; keyboard is the operator fallback. / BIOPAC domyślnie wyłączony; przyciski dotyczą Quest, klawiatura stanowi zapas dla operatora.
+
+Status / Status: code reviewed against documentation; desktop, HMD and BIOPAC hardware tests pending / kod sprawdzony z dokumentacją; testy na sprzęcie oczekują.

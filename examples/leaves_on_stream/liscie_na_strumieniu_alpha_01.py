@@ -5,11 +5,11 @@ Uruchom F5 w Vizardzie. Nie wymaga modeli, tekstur ani bibliotek zewnętrznych.
 ENTER: start sesji; SPACJA: liść; P: pauza; R: nowa sesja;
 H: napisy; strzałki: rozglądanie; HOME: przywróć widok; ESC: wyjście.
 
-Desktop-first: HardwareRig jest jedynym miejscem konfiguracji sprzętu.
-Na później: MODE='VIZCONNECT' + własny plik konfiguracji Quest 3 PC VR.
-Konfiguracja nie jest dołączona ani przetestowana; ma ustawić tracking
-w początku świata, na pomoście. Przycisk kontrolera należy podłączyć do
-experience.release_leaf(). Nie zmieniamy wtedy animacji ani logiki sesji.
+Desktop or OpenXR PC VR selected at launch / Wybór Desktop lub OpenXR przy starcie.
+Quest 3: Link/Air Link. A starts, trigger releases, B pauses; keyboard R/ESC.
+Quest 3: A start, spust wypuszcza liść, B pauza; klawiatura R/ESC.
+No external Vizconnect file / Bez zewnętrznego pliku Vizconnect.
+Hardware tests pending / Testy sprzętowe oczekują.
 Napisy są obiektami świata 3D, a nie przechwyceniem ekranu jednego oka.
 
 Alfa ma oprawę proceduralną, bez nagrania głosu i bez dźwięku.
@@ -30,8 +30,86 @@ import viz
 import vizact
 
 # PARAMETRY: metry, sekundy. Zmiana seed odtwarza inny układ otoczenia.
-MODE = 'DESKTOP'
-VIZCONNECT_CONFIG = 'vizconnect_quest3.py'
+# Shared startup pattern / Wspolny schemat uruchomienia (WorldViz Vizard 8.3.1).
+import viz
+import vizact
+import vizinput
+
+def start_display():
+    choice = vizinput.choose('Display mode / Tryb wyswietlania',
+                             ['Desktop / Monitor', 'VR / Gogle (OpenXR)'])
+    viz.setMultiSample(4)
+    viz.go()
+    hmd = None
+    if choice == 1:
+        try:
+            import openxr
+            openxr.config.AssignDefaultInputActions = True
+            client = openxr.getClient()
+            if client is None:
+                raise RuntimeError('No OpenXR runtime / Brak runtime OpenXR')
+            for space in (openxr.REFERENCE_SPACE_STAGE, openxr.REFERENCE_SPACE_LOCAL_FLOOR):
+                if client.isReferenceSpaceSupported(space):
+                    client.setReferenceSpace(space)
+                    break
+            else:
+                raise RuntimeError('Floor tracking unavailable / Brak sledzenia podlogi')
+            hmd = openxr.HMD(window=viz.MainWindow)
+            head = hmd.getSensor()
+            if head is None:
+                raise RuntimeError('No head sensor / Brak sensora glowy')
+            hmd.setMonoMirror(True)
+            viz.mouse.setOverride(viz.ON)
+            link = viz.link(head, viz.MainView)
+            print('VR / Gogle: OpenXR')
+            return ('VR', openxr, client, hmd, link)
+        except Exception as exc:
+            if hmd is not None:
+                try:
+                    hmd.remove()
+                except Exception:
+                    pass
+            print('VR failed; desktop fallback / Blad VR; tryb desktop:', exc)
+    viz.mouse.setOverride(viz.ON)
+    viz.MainView.setPosition([0,1.55,0])
+    print('Desktop / Monitor')
+    return ('DESKTOP', None, None, None, None)
+
+class ControllerButtons:
+    # Rising edges only; ignore held buttons on focus regain.
+    # Tylko nowe nacisniecia; ignoruj przytrzymanie po odzyskaniu fokusu.
+    def __init__(self, display, bindings):
+        self.mode, self.xr, self.client, self.hmd, self.link = display
+        self.bindings = bindings
+        self.previous = None
+        self.warned = False
+
+    def update(self):
+        if self.mode != 'VR':
+            return
+        try:
+            if self.client.getSessionState() != self.xr.SESSION_STATE_FOCUSED:
+                self.previous = None
+                return
+            right = self.xr.getRightHand()
+            if right is None:
+                self.previous = None
+                return
+            current = [bool(right.getInputState(getattr(self.xr, name)))
+                       for name, callback in self.bindings]
+        except Exception as exc:
+            self.previous = None
+            if not self.warned:
+                print('Controller unavailable; use keyboard / Kontroler niedostepny; uzyj klawiatury:', exc)
+                self.warned = True
+            return
+        previous = self.previous
+        self.previous = current
+        if previous is not None:
+            for i, pressed in enumerate(current):
+                if pressed and not previous[i]:
+                    self.bindings[i][1]()
+
 SEED = 2418
 SESSION_SECONDS = 300.0
 FLOW_SPEED = 0.36                  # m/s, prędkość oddalania się liści
@@ -45,32 +123,19 @@ EYE_HEIGHT = 1.55
 
 class HardwareRig(object):
     def __init__(self):
-        viz.setMultiSample(4)
         self.yaw, self.pitch = 0.0, 16.0
-        if MODE == 'DESKTOP':
-            viz.setOption('viz.window.width', 1280)
-            viz.setOption('viz.window.height', 800)
-            viz.go()
-            viz.mouse.setOverride(viz.ON)
-            self.home()
-        elif MODE == 'VIZCONNECT':
-            path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                VIZCONNECT_CONFIG)
-            if not os.path.isfile(path):
-                raise RuntimeError('Brak konfiguracji Quest: ' + path)
-            import vizconnect
-            vizconnect.go(path)
-        else:
-            raise ValueError('Nieznany MODE: ' + MODE)
+        self.display = start_display()
+        self.mode = self.display[0]
+        self.home()
 
     def home(self):
-        if MODE == 'DESKTOP':
+        if self.mode == 'DESKTOP':
             self.yaw, self.pitch = 0.0, 16.0
             viz.MainView.setPosition([0, EYE_HEIGHT, 0])
             viz.MainView.setEuler([self.yaw, self.pitch, 0])
 
     def update(self, dt):
-        if MODE != 'DESKTOP':
+        if self.mode != 'DESKTOP':
             return
         self.yaw += 32 * dt * (int(viz.key.isDown(viz.KEY_RIGHT)) -
                                int(viz.key.isDown(viz.KEY_LEFT)))
@@ -236,7 +301,7 @@ class Experience(object):
         self.text.setScale([.087,.087,.087])
         self.text.color(.95,.94,.83)
         self.text.disable(viz.LIGHTING)
-        self.hint = viz.addText3D('ENTER: start   SPACJA: liść   P: pauza\nH: napisy   R: od nowa   strzałki: widok')
+        self.hint = viz.addText3D('ENTER/A: start   SPACE/trigger: leaf / lisc\nP/B: pause / pauza   R: reset   ESC: exit / wyjscie')
         self.hint.alignment(viz.ALIGN_CENTER_CENTER)
         self.hint.setPosition([0,1.01,4.10])
         self.hint.setScale([.048,.048,.048])
@@ -281,9 +346,9 @@ class Experience(object):
     def refresh(self):
         f = self.elapsed / max(1,SESSION_SECONDS)
         if not self.running:
-            message = 'Liście na strumieniu\nUsiądź wygodnie. To chwila na obserwację.\nNaciśnij ENTER, gdy chcesz zacząć.'
+            message = 'Liście na strumieniu\nUsiądź wygodnie. To chwila na obserwację.\nNaciśnij ENTER lub A, gdy chcesz zacząć.'
         elif self.paused:
-            message = 'Pauza\nMożesz przerwać w dowolnym momencie.\nP — wróć do ćwiczenia.'
+            message = 'Pauza\nMożesz przerwać w dowolnym momencie.\nP lub B — wróć do ćwiczenia.'
         elif f >= 1:
             message = 'Na dziś wystarczy.\nZauważ otoczenie i kontakt stóp z podłożem.\nCo zabierzesz z tej chwili do swojego dnia?'
         elif self.elapsed < self.feedback_until:
@@ -291,7 +356,7 @@ class Experience(object):
         elif f < .10:
             message = 'Zauważ wodę, kolory i płynące liście.\nOddychaj tak, jak jest Ci wygodnie.\nNie musisz niczego zmieniać.'
         elif f < .24:
-            message = 'Gdy zauważysz myśl, możesz wyobrazić ją na liściu.\nSPACJA wypuszcza liść na wodę.\nNie wpisuj myśli — wystarczy ją zauważyć.'
+            message = 'Gdy zauważysz myśl, możesz wyobrazić ją na liściu.\nSPACJA lub spust wypuszcza liść na wodę.\nNie wpisuj myśli — wystarczy ją zauważyć.'
         elif f < .46:
             message = 'Pozwól liściowi płynąć we własnym tempie.\nJeśli myśl wraca, to w porządku.\nMożesz zauważyć ją jeszcze raz.'
         elif f < .72:
@@ -315,6 +380,11 @@ class Experience(object):
 rig = HardwareRig()
 scene = StreamScene()
 experience = Experience(scene)
+buttons = ControllerButtons(rig.display, [
+    ('CONTROLLER_A_BUTTON', experience.start),
+    ('CONTROLLER_TRIGGER_BUTTON', experience.release_leaf),
+    ('CONTROLLER_B_BUTTON', experience.pause),
+])
 
 vizact.onkeydown(viz.KEY_RETURN, experience.start)
 vizact.onkeydown(' ', experience.release_leaf)
@@ -328,9 +398,10 @@ def update():
     # Ograniczenie dt zapobiega skokom po zatrzymaniu debuggera/okna.
     dt = min(max(viz.getFrameElapsed(),0.0),.1)
     rig.update(dt)
+    buttons.update()
     experience.update(dt)
 
 
 vizact.onupdate(0,update)
-print('Liście na strumieniu | alfa 0.1 | ' + MODE)
+print('Liście na strumieniu | alfa 0.1 | ' + rig.mode)
 print('ENTER start | SPACJA liść | P pauza | R reset | H napisy | HOME widok')

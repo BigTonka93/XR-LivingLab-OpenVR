@@ -15,11 +15,14 @@ from collections import deque
 # QUEST 3 / OPENXR
 # ============================================================
 
-# Ta wersja jest przeznaczona do PC VR.
-# Vizard działa na komputerze, a Quest 3 łączy się przez Quest Link/Air Link.
-# Jeżeli OpenXR nie wystartuje, skrypt przejdzie awaryjnie do trybu desktop.
+# PC VR: Vizard runs on Windows; Quest 3 uses Link/Air Link.
+# PC VR: Vizard dziala na Windows; Quest 3 przez Link/Air Link.
+# Failed OpenXR initialization falls back to desktop / W razie bledu: desktop.
 
-USE_QUEST3_OPENXR = True
+# Select rendering mode / Wybierz tryb wyswietlania.
+import vizinput
+choice = vizinput.choose('Display mode / Tryb wyswietlania', ['Desktop / Monitor', 'VR / Gogle (OpenXR)'])
+USE_QUEST3_OPENXR = (choice == 1)
 SHOW_XR_JOINT_MARKERS = True
 CONTROLLER_FAKE_FINGER_GAP = 0.085
 # Controllers: right stick Y = height (m), left stick X = width multiplier.
@@ -144,6 +147,7 @@ if openxr is not None:
         print('')
 
 if xr_ready:
+    viz.mouse.setOverride(viz.ON)
     print('OpenXR aktywny - obraz wysylany do Quest 3.')
     print(('OpenXR runtime:', xr_client.getSystemInfo().runtimeName))
     print(('OpenXR device:', xr_client.getSystemInfo().systemName))
@@ -229,7 +233,28 @@ MODEL_PATH = os.path.join(
 print("Loading environment:", ENV)
 print("File:", MODEL_PATH)
 
-gallery = viz.addChild(MODEL_PATH)
+# Use the installed model if available; otherwise create a self-contained gallery.
+# Uzyj legalnie pozyskanego modelu albo proceduralnej galerii bez zasobow.
+gallery = None
+if os.path.isfile(MODEL_PATH):
+    gallery = viz.addChild(MODEL_PATH)
+elif ENV == 'GALLERY':
+    print('Model missing / Brak modelu: procedural gallery / galeria proceduralna')
+    def room_box(size, pos, color):
+        obj = vizshape.addBox(size=size)
+        obj.setPosition(pos)
+        obj.color(color)
+        return obj
+    room_box([10,.1,12],[0,-.05,3],[.58,.58,.55])
+    room_box([10,3.2,.12],[0,1.6,9],[.85,.85,.82])
+    for side in (-1,1):
+        room_box([.12,3.2,12],[side*5,1.6,3],[.85,.85,.82])
+    for x, color in [(-3,[.22,.43,.65]),(0,[.72,.42,.21]),(3,[.30,.58,.40])]:
+        room_box([1.7,1.25,.12],[x,1.65,8.85],[.16,.16,.16])
+        room_box([1.55,1.1,.14],[x,1.65,8.76],color)
+        room_box([.65,.65,.16],[x-.2,1.65,8.66],[.82,.77,.55])
+else:
+    raise RuntimeError('Missing model / Brak modelu: ' + MODEL_PATH)
 
 # ============================================================
 # HELPERS
@@ -1968,3 +1993,5 @@ right_hand = hands.right_hand
 portal = PerceptualPortalFX(left_hand, right_hand)
 if xr_ready:
     hands.attach_portal(portal)
+
+# ESC closes the script; restart with F5 / ESC zamyka, F5 uruchamia ponownie.

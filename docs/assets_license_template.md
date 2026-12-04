@@ -1,3 +1,6 @@
-# Asset register
+# Asset register / Rejestr zasobów
 
-For every asset record filename, creator, source URL, exact license, attribution and permission to redistribute. Mark modifications. Do not include assets with unknown or incompatible rights; provide lawful acquisition instructions instead.
+| File / Plik | Creator / Autor | Source URL / Źródło | Exact license / Licencja | Attribution / Uznanie autorstwa | Redistribution permitted? / Redystrybucja? | Changes / Zmiany |
+|---|---|---|---|---|---|---|
+
+Do not commit assets of unknown or incompatible rights; provide lawful acquisition instructions instead. / Nie publikuj zasobów o nieznanych lub niezgodnych prawach; podaj instrukcję legalnego pozyskania.
