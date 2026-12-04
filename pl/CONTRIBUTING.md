@@ -3,7 +3,7 @@
 # Projekty indywidualne studentów
 
 1. Utwórz fork repozytorium na swoim osobistym koncie GitHub, sklonuj go i utwórz gałąź projektu.
-2. Utwórz dokładnie jeden własny katalog: `experiences/students/<login-github>` (login małymi literami, zgodny z kontem GitHub). Skopiuj do niego [szablon](../template/pl/README.md) lub [przykład](README.md#jak-zacząć). Nie zmieniaj plików poza swoim katalogiem.
+2. Utwórz dokładnie jeden własny katalog: `experiences/students/<login-github>` (login małymi literami, zgodny z kontem GitHub; `pl` i `en` są zastrzeżone dla dokumentacji, w razie kolizji skontaktuj się z prowadzącym). Skopiuj do niego [szablon](../template/pl/README.md) lub [przykład](README.md#jak-zacząć). Nie zmieniaj plików poza swoim katalogiem.
 3. Zmień nazwę skryptu uruchomieniowego na `main.py`. Dodaj osobne pliki `pl/README.md`, `en/README.md`, `pl/ASSETS_LICENSE.md` i `en/ASSETS_LICENSE.md` oraz legalnie pozyskane zasoby. Korzystaj ze [wzoru dokumentacji](../docs/pl/experience_readme_template.md) i [rejestru zasobów](../docs/pl/assets_license_template.md).
 4. Otwórz jeden roboczy Pull Request (Draft) ze swojej gałęzi w forku do gałęzi main głównego repozytorium. W zakładce Files changed sprawdź, czy wszystkie zmiany, również ścieżki źródłowe przenoszonych plików, dotyczą wyłącznie Twojego katalogu. Pull Request kieruje się do gałęzi, nie do folderu.
 5. Co tydzień wykonaj commit i push postępu do tej samej gałęzi. Zaktualizuj ten sam Pull Request krótkim opisem zmian, testów i kolejnych kroków. W razie potrzeby synchronizuj fork bez edycji wspólnych plików.

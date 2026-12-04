@@ -7,7 +7,7 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 ## Jak zacząć
 
 1. Zainstaluj [WorldViz Vizard 8.3.1](https://www.worldviz.com/vizard) na Windows. Uruchamiaj skrypty w Vizardzie, nie w zwykłym Pythonie.
-2. Sklonuj repozytorium lub wybierz **Code → Download ZIP** i rozpakuj cały katalog.
+2. Utwórz fork na swoim koncie GitHub i sklonuj go (np. przez GitHub Desktop). Do samego testowania możesz pobrać ZIP.
 3. Otwórz skrypt przykładu w edytorze Vizarda, naciśnij F5 i wybierz tryb Desktop lub VR.
 4. Wybierz punkt wyjścia:
 
@@ -17,7 +17,7 @@ Otwarte prototypy badawcze i dydaktyczne wykorzystujące sztukę i rzeczywistoś
 | [Portal sztuki](../examples/art_portal/pl/README.md) | Galeria i efekty percepcyjne |
 | [Liście na strumieniu](../examples/leaves_on_stream/pl/README.md) | Pięciominutowe ćwiczenie uważności i defuzji poznawczej |
 
-5. Utwórz fork repozytorium i skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/README.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](CONTRIBUTING.md).
+5. Skopiuj wybrany przykład lub szablon do własnego katalogu w [experiences/students/](../experiences/students/pl/README.md). Zmień nazwę skryptu uruchomieniowego na `main.py` i zapoznaj się z [zasadami współpracy](CONTRIBUTING.md).
 
 Co tydzień przesyłaj postęp do swojej gałęzi i aktualizuj jeden roboczy Pull Request. Zobacz [plan czterech zajęć](../docs/pl/student_workflow.md).
 

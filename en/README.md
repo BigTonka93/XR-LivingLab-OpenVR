@@ -7,7 +7,7 @@ Open-source research and teaching prototypes using art and virtual reality to su
 ## Getting started
 
 1. Install [WorldViz Vizard 8.3.1](https://www.worldviz.com/vizard) on Windows. Run scripts in Vizard, not ordinary Python.
-2. Clone this repository or select **Code → Download ZIP** and extract the entire folder.
+2. Fork the repository to your GitHub account and clone your fork (e.g. using GitHub Desktop). For testing only, you can download a ZIP.
 3. Open an example script in the Vizard IDE, press F5 and choose Desktop or VR.
 4. Choose a starting point:
 
@@ -17,7 +17,7 @@ Open-source research and teaching prototypes using art and virtual reality to su
 | [Art Portal](../examples/art_portal/en/README.md) | Gallery and perceptual effects |
 | [Leaves on a Stream](../examples/leaves_on_stream/en/README.md) | Five-minute mindfulness and cognitive defusion exercise |
 
-5. Fork the repository and copy the chosen example or starter into your individual directory under [experiences/students/](../experiences/students/en/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
+5. Copy the chosen example or starter into your individual directory under [experiences/students/](../experiences/students/en/README.md). Rename the entry script to `main.py` and follow the [contribution rules](CONTRIBUTING.md).
 
 Submit progress every week by pushing to your project branch and updating one draft pull request. See the [four-session plan](../docs/en/student_workflow.md).
 
