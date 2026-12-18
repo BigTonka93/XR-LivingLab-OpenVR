@@ -5,23 +5,18 @@
 - Rok powstania: 2026
 - Tytuł projektu: Latające wyspy – miejsce swobody
 - Adres projektu: https://github.com/gpVRLABippas/XR-LivingLab-OpenVR/tree/main/experiences/students/s35952
-- Licencja kodu: GPL-3.0
-- Preferowany sposób cytowania: Kubiena, P. (2026). *Latające wyspy – miejsce swobody* [Doświadczenie VR, wersja beta 0.3]. XR Living Lab, IP PAN. https://github.com/gpVRLABippas/XR-LivingLab-OpenVR
-- Wkład własny i wykorzystane prace: scena (wyspy, falująca trawa, wodospad z mostkiem i stawem, ptaki, plac zabaw z huśtawką, taras widokowy, latający żaglowiec, wiatrak, balon, hamak, dmuchawce, drogi z chmur, podłoga z chmur, niebo, słońce, wiatr i jego dźwięk, tabliczka), poruszanie się, przebieg doświadczenia, oddychające promienie słońca i teksty są wkładem własnym. Schemat uruchomienia (wybór Desktop/VR), obsługa przycisków kontrolera, rozglądanie się i stopka BIOPAC pochodzą z [szablonu XR Living Lab](https://github.com/gpVRLABippas/XR-LivingLab-OpenVR/tree/main/template).
-
-Autor zachowuje prawa autorskie do własnego wkładu. Zobacz [zasady współpracy i autorstwa](https://github.com/gpVRLABippas/XR-LivingLab-OpenVR/blob/main/pl/ZASADY_WSPOLPRACY.md).
 
 ## Koncepcja
 Doświadczenie ma dać uczestnikowi **poczucie wolności, lekkości i swobody**. Uczestnik znajduje się wysoko nad chmurami, na dużej wyspie porośniętej trawą, która faluje na wietrze. Dookoła unoszą się inne wyspy z drzewami. Z największej spada w chmury szeroki wodospad. Wysoko nad wyspami krążą ptaki. Na małej wyspie tuż obok wyspy startowej jest plac zabaw: wieża ze zjeżdżalnią, piaskownica, drabinki i huśtawka kołysząca się na gałęzi drzewa. Na wszystkich głównych wyspach rosną dmuchawce, z których wiatr porywa białe nasiona. Z najbliższej wyspy wystaje nad chmury drewniany taras widokowy, a na wprost niego po chmurach powoli żegluje latający drewniany żaglowiec z białymi żaglami; na środkowej obraca się wiatrak, nad strumieniem przy wodospadzie stoi łukowy mostek, a staw otaczają kamienie i lilie wodne. Nad najwyższą małą wyspą unosi się przywiązany balon na ogrzane powietrze, a na najmniejszej, między dwoma drzewami, kołysze się hamak. Na każdej wyspie przy wejściu z drogi z chmur stoi drewniana tabliczka z nazwą wyspy i krótkim opisem (np. „Wyspa Wiatru”, „Wyspa Zabawy”). Wyspy łączą wijące się drogi z chmur, a pod nimi rozciąga się miękka podłoga z chmur. Nad horyzontem świeci słońce, przez scenę przelatują smugi wiatru i słychać jego szum.
 
-W tym świecie **nic nie trzeba**. Można stać i patrzeć albo pójść dowolną drogą na dowolną wyspę. Nawet upadek nie jest zagrożeniem: chmury łapią i podrzucają w górę jak trampolina. Krótkie wskazówki zapraszają kolejno do szerokiego spojrzenia, swobodnego ruchu, puszczenia napięcia z wiatrem i spojrzenia na swoje sprawy „z góry”.
+W tym świecie **nic nie trzeba**. Można stać i patrzeć albo pójść dowolną drogą na dowolną wyspę. Nawet upadek nie jest zagrożeniem: chmury łapią i podrzucają w górę jak trampolina. Krótkie wskazówki prowadzą kolejno przez rzeczy na wyspach: taras nad chmurami, plac zabaw, dmuchawce, wiatrak, balon, wodospad i hamak. Każda z nich jest obrazem swobody, lekkości albo odpoczynku.
 
 To własny pomysł, inspirowany uważnością (MBCT), technikami dystansowania się od problemów i badaniami nad zachwytem (awe) w otwartej przestrzeni. Środowisko należy do grupy środowisk wykraczających poza realizm z [katalogu pomysłów](https://github.com/gpVRLABippas/XR-LivingLab-OpenVR/blob/main/docs/pl/pomysly_na_srodowiska.md).
 
 ## Scenariusz: co uczestnik widzi, robi i słyszy
 - **Widzi:** otwarty, jasny krajobraz bez ścian i granic, wyspy na różnych odległościach, wodospad i horyzont. Wokół słońca świecą żółte promienie, które powoli się obracają, a w czasie ćwiczenia rosną i maleją w rytmie oddechu.
-- **Robi:** oddycha w rytmie promieni słońca (wdech 4 s, gdy rosną, wydech 6 s, gdy maleją), rozgląda się, a w środkowej części **sam wybiera, dokąd pójść**, i wędruje po drogach z chmur. Może też celowo zeskoczyć z wyspy i dać się podrzucić chmurom.
-- **Obserwuje ruch:** szybujące i machające skrzydłami ptaki, kołyszącą się huśtawkę na placu zabaw i nasiona dmuchawców niesione przez wiatr z każdej głównej wyspy. W etapie „lekkość” przy każdym wydechu wiatr porywa z dmuchawców znacznie więcej nasion, jakby razem z nimi odlatywało napięcie.
+- **Robi:** oddycha w rytmie promieni słońca (wdech 4 s, gdy rosną, wydech 6 s, gdy maleją), rozgląda się, i **sam wybiera, czy i dokąd pójść**, wędrując po drogach z chmur do miejsc z kolejnych wskazówek. Może też celowo zeskoczyć z wyspy i dać się podrzucić chmurom.
+- **Obserwuje ruch:** szybujące i machające skrzydłami ptaki, kołyszącą się huśtawkę na placu zabaw i nasiona dmuchawców niesione przez wiatr z każdej głównej wyspy. W etapie z dmuchawcami przy każdym wydechu wiatr porywa z dmuchawców znacznie więcej nasion, jakby razem z nimi odlatywało napięcie.
 - **Słyszy:** łagodny szum przechodzącego wiatru, który narasta i cichnie jak podmuchy.
 - **Czyta:** krótkie wskazówki na drewnianej tabliczce na wyspie startowej (widocznej też w goglach), a na monitorze dodatkowo jako napis na dole ekranu, żeby można je było czytać podczas wędrówki.
 
@@ -30,10 +25,10 @@ To własny pomysł, inspirowany uważnością (MBCT), technikami dystansowania s
 
 **Mechanizm:**
 1. *Otwarta przestrzeń i zachwyt.* Rozległy widok bez granic, wysokość i baśniowe elementy (latające wyspy, wodospad w chmurach) mają wywołać zachwyt (awe). Zachwyt wiąże się z poczuciem „małego ja”, czyli mniejszym skupieniem na sobie i swoich problemach, oraz z większą otwartością.
-2. *Swoboda wyboru (autonomia).* W środkowej części uczestnik sam decyduje, dokąd iść, i nie ma złej drogi. Doświadczenie autonomii jest według teorii autodeterminacji jedną z podstawowych potrzeb psychologicznych i sprzyja dobremu samopoczuciu.
+2. *Swoboda wyboru (autonomia).* Uczestnik sam decyduje, czy i którą drogą pójść do kolejnych miejsc, i nie ma złej drogi. Doświadczenie autonomii jest według teorii autodeterminacji jedną z podstawowych potrzeb psychologicznych i sprzyja dobremu samopoczuciu.
 3. *Bezpieczna lekkość.* Upadek kończy się miękkim odbiciem od chmur zamiast porażki. Świat „wybacza”, więc można się poruszać bez napięcia i bez oceniania siebie.
-4. *Wolny oddech.* Promienie słońca wyznaczają rytm około 6 oddechów na minutę z dłuższym wydechem. Taki oddech wiąże się ze spadkiem pobudzenia i wzrostem zmienności rytmu serca. Wydech łączy się z obrazem wiatru, który „zabiera” napięcie.
-5. *Spojrzenie z dystansu.* W ostatniej części uczestnik patrzy z góry na chmury, a wskazówka mówi, że jego sprawy „mogą poczekać na dole”. To metafora techniki dystansowania się (self-distancing), która pomaga patrzeć na problemy z szerszej perspektywy.
+4. *Wolny oddech.* Wskazówki przy dmuchawcach, balonie i hamaku zachęcają do spokojnego oddechu z dłuższym wydechem, a promienie słońca w tle pulsują w rytmie około 6 oddechów na minutę. Taki oddech wiąże się ze spadkiem pobudzenia i wzrostem zmienności rytmu serca. Wydech łączy się z obrazem wiatru, który „zabiera” napięcie.
+5. *Spojrzenie z dystansu.* Przy wodospadzie uczestnik patrzy z góry, jak woda spada w chmury, a wskazówka mówi, że razem z nią odpływa „to, co ciąży”. To metafora techniki dystansowania się (self-distancing), która pomaga patrzeć na problemy z szerszej perspektywy.
 6. *Odpoczynek od codzienności.* Według teorii regeneracji uwagi pomaga „bycie gdzie indziej” (being away) i poczucie rozległego, spójnego świata (extent), a środowisko jest zaprojektowane tak, żeby dawało oba te wrażenia.
 
 ## Element artystyczny i jego funkcja
@@ -47,25 +42,24 @@ Dziełem jest **samo środowisko**: scena-instalacja w stylu baśniowego, malars
 ## Przebieg doświadczenia (ok. 5 minut)
 Sesja trwa 300 s (`SESSION_SECONDS = 300`). Czasy i teksty etapów są w liście `ETAPY` w `main.py`.
 
-| Czas | Etap | Wskazówka i element świata | Marker |
+| Czas | Etap | Wskazówka i element na wyspie | Marker |
 |---|---|---|---|
 | przed startem | – | „Latające wyspy. Miejsce swobody. Naciśnij ENTER…”. Można chodzić. | – |
 | 0–20 s | **Wprowadzenie** | „Witaj nad chmurami. Tutaj nic nie musisz.” Uczestnik wraca na start. | 1 START |
-| 20–40 s | **Wprowadzenie** | Instrukcja oddechu z **promieniami słońca**: wdech, gdy rosną, wydech, gdy maleją. | – |
-| 40–65 s | **Ćwiczenie: ptaki** | Szerokie spojrzenie; **ptaki** krążące nad wyspami, „wolne jak Ty teraz”. | 12 PTAKI |
-| 65–90 s | **Ćwiczenie: żaglowiec** | **Żaglowiec** przed Wyspą Widoków, który „płynie bez pośpiechu”; oddech ze słońcem. | 13 ZAGLOWIEC |
-| 90–140 s | **Ćwiczenie: swoboda** | Wędrówka na dowolną wyspę po **drogach z chmur**. „Nie ma złej drogi.” | 14 SWOBODA |
-| 140–165 s | **Ćwiczenie: zabawa** | **Plac zabaw i huśtawka** na Wyspie Zabawy: przypomnienie beztroskiej zabawy bez celu. | 15 ZABAWA |
-| 165–200 s | **Ćwiczenie: lekkość** | Zatrzymanie się; z każdym wydechem napięcie odlatuje z **nasionami dmuchawców** (przy wydechu wiatr porywa ich dużo więcej). | 16 LEKKOSC |
-| 200–225 s | **Ćwiczenie: wiatr** | Ten sam wiatr kręci **wiatrakiem** i niesie **balon**; „pozwól mu nieść także Ciebie”. | 18 WIATR |
-| 225–250 s | **Ćwiczenie: z góry** | Promienie przestają pulsować. Spojrzenie w dół na **wodospad** i chmury: „Twoje sprawy poczekają na dole.” | 19 Z_GORY |
-| 250–280 s | **Zakończenie** | **Hamak** na Wyspie Odpoczynku; „Zabierz ze sobą tę lekkość.” | 20 ZAKONCZENIE |
-| 280–300 s | **Zakończenie** | „Poczuj stopy na podłodze i wróć do pokoju.” | – |
+| 20–40 s | **Wprowadzenie** | „Na wyspach czeka wiele rzeczy. Idź tam, dokąd chcesz. Oddychaj spokojnie.” | – |
+| 40–75 s | **Ćwiczenie: taras** | **Wyspa Widoków**: wejście na taras i stanie nad chmurami, spojrzenie przed siebie. | 12 TARAS |
+| 75–110 s | **Ćwiczenie: zabawa** | **Wyspa Zabawy**: huśtawka i zjeżdżalnia, przypomnienie zabawy bez celu. | 13 ZABAWA |
+| 110–140 s | **Ćwiczenie: dmuchawce** | **Dmuchawce** na wyspach: z każdym wydechem napięcie odlatuje z ich nasionami (przy wydechu wiatr porywa ich dużo więcej). | 14 DMUCHAWCE |
+| 140–170 s | **Ćwiczenie: wiatrak** | **Wyspa Wiatru**: wiatrak kręci się bez wysiłku; „pozwól, by wiatr niósł i Ciebie”. | 15 WIATRAK |
+| 170–200 s | **Ćwiczenie: balon** | **Wyspa Balonu**: balon unosi się lekko; z każdym oddechem jest lżej. | 16 BALON |
+| 200–235 s | **Ćwiczenie: wodospad** | **Wyspa Wodospadu**: woda spada w chmury, „a z nią to, co ciąży”. | 18 WODOSPAD |
+| 235–270 s | **Ćwiczenie: hamak** | **Wyspa Odpoczynku**: hamak kołysze się; oddech w rytmie jego kołysania. | 19 HAMAK |
+| 270–300 s | **Zakończenie** | „Zabierz ze sobą tę lekkość. Poczuj stopy na podłodze i wróć do pokoju.” | 20 ZAKONCZENIE |
 | po 300 s | **Zakończenie** | „Dziękujemy! Możesz zostać tu dłużej.” R – od nowa, ESC – wyjście. | 2 END |
 
-Każdy etap ćwiczenia kieruje uwagę na inny element świata, który symbolizuje wolność lub lekkość. Uczestnik nie musi do niego podchodzić; wystarczy, że go zauważy (nazwy wysp są na tabliczkach przy wejściach).
+Każdy etap ćwiczenia kieruje uwagę na inną rzecz na wyspach, która symbolizuje wolność lub lekkość. Uczestnik może do niej pójść po drogach z chmur albo tylko na nią spojrzeć (nazwy wysp są na tabliczkach przy wejściach).
 
-W czasie sesji każde wejście na inną wyspę jest oznaczane markerem 17 z nazwą wyspy. Promienie zmieniają wielkość płynnie, bez migania; poza ćwiczeniem oddechu wracają spokojnie do średniej wielkości.
+W czasie sesji każde wejście na inną wyspę jest oznaczane markerem 17 z nazwą wyspy.
 
 ## Sterowanie
 
@@ -78,16 +72,9 @@ W czasie sesji każde wejście na inną wyspę jest oznaczane markerem 17 z nazw
 | ESC | — | Przerwanie i wyjście z programu |
 | W / S / A / D | — | Chodzenie (tylko desktop) |
 | Strzałki | Ruch głowy | Rozglądanie się |
-| HOME | — | Powrót na start (desktop) |
 | H | — | Pokazanie / ukrycie listy klawiszy na ekranie |
-| T | Spust | Znacznik testowy BIOPAC |
 
 Na monitorze lista klawiszy jest w lewym górnym rogu, a bieżąca wskazówka na dole ekranu. W goglach wskazówki są na tabliczce na wyspie startowej. W VR nie ma sztucznego ruchu: uczestnik rozgląda się ruchem głowy, a wędrówka po wyspach jest dostępna tylko na monitorze.
-
-## Przerwanie i restart
-- **P** zatrzymuje doświadczenie: czas sesji stoi, tabliczka pokazuje „Pauza”. Ponowne P wznawia od tego samego miejsca.
-- **R** przerywa sesję (marker 4 ABORT, jeśli trwała), wysyła marker 5 RESET, przenosi uczestnika na start, kasuje pauzę i przywraca tekst początkowy. Potem można zacząć od nowa ENTER-em.
-- **ESC** przerywa sesję (marker 4 ABORT) i bezpiecznie zamyka program.
 
 ## Markery BIOPAC
 Tryb domyślny `MARKER_MODE = 'OFF'`: markery są tylko wypisywane w konsoli, sprzęt nie jest potrzebny.
@@ -100,18 +87,18 @@ Tryb domyślny `MARKER_MODE = 'OFF'`: markery są tylko wypisywane w konsoli, sp
 | 4 | ABORT – przerwanie (R lub ESC w trakcie) |
 | 5 | RESET – powrót do stanu początkowego |
 | 6 / 7 | PAUSE / RESUME – pauza i wznowienie |
-| 12 | PTAKI – początek ćwiczenia, szerokie spojrzenie |
-| 13 | ZAGLOWIEC – żaglowiec przed Wyspą Widoków |
-| 14 | SWOBODA – swobodna wędrówka |
-| 15 | ZABAWA – plac zabaw |
-| 16 | LEKKOSC – puszczanie napięcia z nasionami dmuchawców |
+| 12 | TARAS – początek ćwiczenia, Wyspa Widoków |
+| 13 | ZABAWA – plac zabaw na Wyspie Zabawy |
+| 14 | DMUCHAWCE – puszczanie napięcia z nasionami |
+| 15 | WIATRAK – Wyspa Wiatru |
+| 16 | BALON – Wyspa Balonu |
 | 17 | WYSPA_… – wejście na inną wyspę w czasie sesji |
-| 18 | WIATR – wiatrak i balon |
-| 19 | Z_GORY – spojrzenie z dystansu |
+| 18 | WODOSPAD – Wyspa Wodospadu |
+| 19 | HAMAK – Wyspa Odpoczynku |
 | 20 | ZAKONCZENIE – początek zakończenia |
 
 ## Hipoteza dotycząca EDA i HRV
-W porównaniu z wprowadzeniem (0–40 s) w części z wolnym oddechem (40–225 s) spodziewamy się wyższej zmienności rytmu serca (HRV, RMSSD), a w częściach „z góry” i „zakończenie” (225–300 s) niższego przewodnictwa skóry (EDA), co wskazywałoby na spadek pobudzenia. W części „swoboda” (90–140 s) możliwy jest krótkotrwały wzrost EDA związany z ruchem i odbijaniem się od chmur; markery 17 pozwalają sprawdzić reakcje wokół wejść na kolejne wyspy. Zmiany HRV lub EDA nie dowodzą poprawy dobrostanu. Subiektywne poczucie swobody warto sprawdzić krótkim pytaniem po sesji.
+W porównaniu z wprowadzeniem (0–40 s) w części ćwiczenia (40–235 s) spodziewamy się wyższej zmienności rytmu serca (HRV, RMSSD), a w częściach „hamak” i „zakończenie” (235–300 s) niższego przewodnictwa skóry (EDA), co wskazywałoby na spadek pobudzenia. Podczas wędrówki między wyspami możliwy jest krótkotrwały wzrost EDA związany z ruchem i odbijaniem się od chmur; markery 17 pozwalają sprawdzić reakcje wokół wejść na kolejne wyspy. Zmiany HRV lub EDA nie dowodzą poprawy dobrostanu. Subiektywne poczucie swobody warto sprawdzić krótkim pytaniem po sesji.
 
 ## Źródła naukowe
 - Keltner, D., Haidt, J. (2003). Approaching awe, a moral, spiritual, and aesthetic emotion. *Cognition and Emotion, 17*(2), 297–314.
@@ -123,15 +110,6 @@ W porównaniu z wprowadzeniem (0–40 s) w części z wolnym oddechem (40–225 
 - Lehrer, P. M., Gevirtz, R. (2014). Heart rate variability biofeedback: how and why does it work? *Frontiers in Psychology, 5*, 756.
 - Segal, Z. V., Williams, J. M. G., Teasdale, J. D. (2013). *Mindfulness-Based Cognitive Therapy for Depression* (2nd ed.). Guilford Press.
 
-## Instalacja, wersja Vizarda i zależności
-WorldViz Vizard 8.3.1 na Windows. Otwórz `main.py` w edytorze Vizarda, naciśnij F5 i wybierz Desktop lub VR (OpenXR). Jedynym plikiem dodatkowym jest dźwięk `assets/wiatr.wav` (wkład własny, zob. [LICENCJE_ZASOBOW.md](LICENCJE_ZASOBOW.md)); bez niego scena działa, tylko bez dźwięku. Używane moduły Vizarda: `viz`, `vizact`, `vizinput`, `vizshape`, opcjonalnie `openxr`, `biopacndt`, `vizparallel`.
-
-## Testy i sprzęt
-- Desktop: [uzupełnij po pełnej próbie, np. „pełny przebieg 5 min, pauza i reset działają – Vizard 8.3.1, Windows 11”]
-- Logika sesji: sprawdzona poza Vizardem na atrapie API (pełne 300 s, wszystkie markery w kolejności, pauza 20 s, zakończenie, restart i reset, marker wejścia na wyspę, przejście każdej drogi z chmur).
-- VR: NIE TESTOWANO
-- BIOPAC: NIE TESTOWANO (`MARKER_MODE = 'OFF'`)
-
 ## Bezpieczeństwo i ograniczenia
 - Brak wymuszonego ruchu kamery, migotania i nagłych bodźców. W VR nie ma sztucznego poruszania się.
 - Chodzenie, spadanie i odbijanie się od chmur (tylko na monitorze) mogą u niektórych osób wywołać lekkie zawroty głowy. Wskazówki tylko zapraszają do ruchu; można też cały czas stać w miejscu.
@@ -142,18 +120,5 @@ WorldViz Vizard 8.3.1 na Windows. Otwórz `main.py` w edytorze Vizarda, naciśni
 - Wydajność: scena ma ok. 2200 prostych brył, ok. 900 kępek trawy i ok. 470 animowanych elementów (wiatr, wodospad, ptaki, huśtawka, hamak, wiatrak, balon, nasiona).
 - Barierki tarasu i mostku są tylko ozdobą i nie zatrzymują uczestnika; zejście z tarasu kończy się spadkiem na chmury i odbiciem. Na słabszym komputerze może działać wolniej; wtedy można zmniejszyć `TRAWA_GESTOSC` albo liczbę strug wodospadu.
 
-## Znane problemy i plan poprawek (przed zajęciami 4)
-- Pełna próba w goglach VR i z BIOPAC.
-- W VR wędrówka po wyspach nie jest dostępna (brak sztucznego ruchu); trzeba sprawdzić, czy etap „swoboda” działa w goglach jako swobodne rozglądanie się, i ewentualnie dodać wersję tekstu dla VR.
-- Pauza dostępna tylko z klawiatury (brak przycisku na kontrolerze).
-- Sprawdzenie głośności i odbioru dźwięku wiatru w słuchawkach i w goglach.
-- Dopracowanie tekstów i czasów etapów po próbach z uczestnikami; krótkie pytanie o poczucie swobody po sesji.
-- Ewentualna optymalizacja liczby obiektów, jeśli scena będzie działać zbyt wolno.
-
 ## Zasoby
 Zobacz [LICENCJE_ZASOBOW.md](LICENCJE_ZASOBOW.md).
-
-## Licencja
-GPL-3.0 dla kodu źródłowego, z zastrzeżeniem sprawdzenia zgodności z licencją środowiska wykonawczego. Dokumentacja: CC BY 4.0.
-
-Prototyp badawczy, nie zwalidowana interwencja kliniczna.
